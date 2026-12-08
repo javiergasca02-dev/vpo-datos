@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
    "distrito": "Vicálvaro",
    "barrio": "Los Berrocales",
    "direccion": null,
-   "lat": 40.375,
-   "lon": -3.553,
+   "lat": 40.38,
+   "lon": -3.565,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "EN_VENTA",
@@ -96,7 +96,7 @@
      "url": "https://aurora-homes.es/promociones/mileta-berrocales/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Precios sin IVA (10 % en VPPL/VPPB de cooperativa, salvo que se indique otra cosa). Las superficies son las anunciadas; la web no aclara si son útiles. Todas con terraza (más grande en bajos y áticos). Aerotermia y suelo radiante.",
    "ejemplo": false,
    "id": "mileta-berrocales",
@@ -159,7 +159,7 @@
      "url": "https://www.prygesa.es/obra-nueva/madrid/vicalvaro/los-ahijones"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Precios sin IVA (10 % en VPPL/VPPB de cooperativa, salvo que se indique otra cosa). Superficie útil interior de 63,69 a 71,31 m² y terraza de 7,25 a 9 m². Solo quedan viviendas de 2 dormitorios (había también de 3). 7 portales, 4 plantas y 2 sótanos. Obras iniciadas con licencia; sin fecha de entrega publicada.",
    "ejemplo": false,
    "id": "ahijones-plaza",
@@ -171,8 +171,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Berrocales",
    "direccion": null,
-   "lat": 40.37736,
-   "lon": -3.55558,
+   "lat": 40.38203,
+   "lon": -3.56721,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "EN_VENTA",
@@ -232,7 +232,7 @@
      "url": "https://www.prygesa.es/obra-nueva/madrid/los-berrocales-vicalvaro/berrocales-urban"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Precios sin IVA (10 % en VPPL/VPPB de cooperativa, salvo que se indique otra cosa).",
    "ejemplo": false,
    "id": "berrocales-urban",
@@ -309,7 +309,7 @@
      "url": "https://www.prygesa.es/obra-nueva/madrid/valdemoro-urban"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Precios sin IVA (10 % en VPPL/VPPB de cooperativa, salvo que se indique otra cosa). 3 portales de baja + 5 plantas, bajos y áticos con terraza. Calificación energética A estimada. La forma de pago está en un PDF de la web.",
    "ejemplo": false,
    "id": "valdemoro-urban",
@@ -386,7 +386,7 @@
      "url": "https://www.prygesa.es/obra-nueva/madrid/parla/las-terrazas-de-parla"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Precios sin IVA (10 % en VPPL/VPPB de cooperativa, salvo que se indique otra cosa). Viviendas desde 68 m² (sin aclarar si útiles); todas con terraza.",
    "ejemplo": false,
    "id": "terrazas-parla",
@@ -451,7 +451,7 @@
      "url": "https://www.prygesa.es/obra-nueva/madrid/soto-de-henares-torrejon-de-ardoz/torrejon-plaza"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Precios sin IVA (10 % en VPPL/VPPB de cooperativa, salvo que se indique otra cosa). Todas con terraza.",
    "ejemplo": false,
    "id": "torrejon-plaza",
@@ -463,8 +463,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Ahijones",
    "direccion": null,
-   "lat": 40.39136,
-   "lon": -3.57058,
+   "lat": 40.39103,
+   "lon": -3.57021,
    "ubicacionAproximada": true,
    "regimen": "VPPB · cooperativa",
    "estado": "PREVISTA",
@@ -498,7 +498,7 @@
      "url": "https://www.prygesa.es/obra-nueva/madrid/los-ahijones-vicalvaro/prado-ahijones-scoop"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Próxima comercialización; aún sin precios ni tipologías publicados.",
    "ejemplo": false,
    "id": "pontia-urban",
@@ -541,7 +541,7 @@
      "url": "https://www.prygesa.es/obra-nueva/madrid/vicalvaro/los-cerros"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Próxima comercialización. La web no indica todavía si es protegida (VPPB/VPPL) o libre.",
    "ejemplo": false,
    "id": "los-cerezos-urban",
@@ -553,8 +553,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Cerros",
    "direccion": null,
-   "lat": 40.40436,
-   "lon": -3.56958,
+   "lat": 40.40403,
+   "lon": -3.56921,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "EN_VENTA",
@@ -609,7 +609,7 @@
      "url": "https://spain.estatenearme.com/en/madrid/madrid/obra-nueva/los-cerros-horizon-ii"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Precio 'desde' según Idealista; otro portal indica desde 269.200 €. Confirmar con la gestora si incluye IVA.",
    "ejemplo": false,
    "id": "los-cerros-horizon-ii",
@@ -621,8 +621,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Ahijones",
    "direccion": null,
-   "lat": 40.38551,
-   "lon": -3.56769,
+   "lat": 40.38601,
+   "lon": -3.56774,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "EN_VENTA",
@@ -656,7 +656,7 @@
      "url": "https://www.idealista.com/venta-obranueva/madrid-madrid/con-vpo/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Asentis gestiona 1.059 viviendas protegidas en diez cooperativas de la Comunidad, con precios desde unos 210.000 € y entregas entre 2027 y 2028.",
    "ejemplo": false,
    "id": "ahijones-horizon-iv",
@@ -668,8 +668,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Cerros",
    "direccion": null,
-   "lat": 40.39851,
-   "lon": -3.56669,
+   "lat": 40.39901,
+   "lon": -3.56674,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "EN_VENTA",
@@ -732,7 +732,7 @@
      "url": "https://brainsre.news/cooper-gestilar-80-viviendas-vppl-los-cerros-madrid/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Todas con terraza, plaza de garaje y trastero.",
    "ejemplo": false,
    "id": "cooper-los-cerros",
@@ -796,7 +796,7 @@
      "url": "https://aurora-homes.es/promociones/iliona-brunete/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "iliona-brunete",
@@ -808,8 +808,8 @@
    "distrito": null,
    "barrio": "Sector 2 «El Olivar»",
    "direccion": null,
-   "lat": 40.40236,
-   "lon": -4.00058,
+   "lat": 40.40203,
+   "lon": -4.00021,
    "ubicacionAproximada": true,
    "regimen": "VPPB · cooperativa",
    "estado": "EN_VENTA",
@@ -881,7 +881,7 @@
      "url": "https://brainsre.news/aurora-homes-87-millones-329-viviendas-brunete/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "tebaris-brunete",
@@ -931,7 +931,7 @@
      "url": "https://aurora-homes.es/promociones/pisos-obra-nueva-el-escorial/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "nevia-el-escorial",
@@ -1010,7 +1010,7 @@
      "url": "https://www.viveme.es/promociones-viviendas-en-venta/madrid/vive-loeches"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Alta calificación energética. Obra al 7 % según la web.",
    "ejemplo": false,
    "id": "vive-loeches",
@@ -1068,7 +1068,7 @@
      "url": "https://viviendapublica.com/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Inscripción ya cerrada. Útil para seguir próximas convocatorias de la EMSV de Boadilla.",
    "ejemplo": false,
    "id": "valenoso-boadilla",
@@ -1122,7 +1122,7 @@
      "url": "https://brainsre.news/vivir-getafe-precios/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Vivienda de protección pública municipal. Todavía no está publicado si será en venta, en alquiler o mixta: vigilar la EMSV de Getafe.",
    "ejemplo": false,
    "id": "el-roson-getafe",
@@ -1165,7 +1165,7 @@
      "url": "https://www.venderoalquilar.com/blog/getafe-y-alcorcon-precio-de-la-vivienda-en-el-sur-de-madrid-en-2026"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Proyecto ganador presentado en octubre de 2026: hasta 1.700 viviendas de promoción pública, la mayoría protegidas, en suelo 100 % público. Largo plazo; sin fechas ni régimen de venta.",
    "ejemplo": false,
    "id": "la-aviacion-getafe",
@@ -1177,8 +1177,8 @@
    "distrito": null,
    "barrio": "Ensanche Sur (SR-5)",
    "direccion": null,
-   "lat": 40.39651,
-   "lon": -3.99769,
+   "lat": 40.39701,
+   "lon": -3.99774,
    "ubicacionAproximada": true,
    "regimen": "VPPB y VPPL",
    "estado": "INSCRIPCION_CERRADA",
@@ -1229,7 +1229,7 @@
      "url": "https://brainsre.news/?p=318268"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "232 VPPB y 38 VPPL adjudicadas por sorteo. Inscripción ya cerrada; Brunete prevé más fases.",
    "ejemplo": false,
    "id": "brunete-sr5-sorteo",
@@ -1241,8 +1241,8 @@
    "distrito": null,
    "barrio": null,
    "direccion": null,
-   "lat": 40.40278,
-   "lon": -3.99587,
+   "lat": 40.40238,
+   "lon": -3.99617,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "PREVISTA",
@@ -1280,7 +1280,7 @@
      "url": "https://pisopropio.es/vivienda-protegida/madrid"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "delora-brunete",
@@ -1292,8 +1292,8 @@
    "distrito": null,
    "barrio": "Ensanche Sur (SR-5)",
    "direccion": null,
-   "lat": 40.39939,
-   "lon": -4.00145,
+   "lat": 40.39948,
+   "lon": -4.00095,
    "ubicacionAproximada": true,
    "regimen": "VPPB · cooperativa",
    "estado": "PREVISTA",
@@ -1327,7 +1327,7 @@
      "url": "https://brainsre.news/?p=308174"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "cerasus-brunete",
@@ -1375,7 +1375,7 @@
      "url": "https://vivirediciones.es/?p=1161881"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "villaviciosa-fase3",
@@ -1418,7 +1418,7 @@
      "url": "https://brainsre.news/retamar-de-la-huerta-3500-nuevas-viviendas-alcorcon/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "3.503 viviendas en total, de ellas 1.123 con algún tipo de protección. Edificios de 4 plantas como máximo. Hay cooperativas VPPL en preparación.",
    "ejemplo": false,
    "id": "retamar-alcorcon",
@@ -1430,8 +1430,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Cerros",
    "direccion": null,
-   "lat": 40.40478,
-   "lon": -3.56487,
+   "lat": 40.40438,
+   "lon": -3.56517,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "EN_VENTA",
@@ -1507,7 +1507,7 @@
      "url": "https://www.idealista.com/documents/public/167105669"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Hay bajos con jardín. Precio 'desde' según el anuncio de Idealista; confirmar si incluye IVA.",
    "ejemplo": false,
    "id": "oasis-los-cerros",
@@ -1519,8 +1519,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Cerros",
    "direccion": "Parcela 7D",
-   "lat": 40.40139,
-   "lon": -3.57045,
+   "lat": 40.40148,
+   "lon": -3.56995,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "EN_VENTA",
@@ -1584,7 +1584,7 @@
      "url": "https://brainsre.news/los-cerros-madrid/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Precio desde 258.287 € para 2 y 3 dormitorios de 61–75 m² según Brains RE. Disponibilidad sin confirmar.",
    "ejemplo": false,
    "id": "niceurban-los-cerros",
@@ -1596,8 +1596,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Berrocales",
    "direccion": null,
-   "lat": 40.37151,
-   "lon": -3.55269,
+   "lat": 40.37701,
+   "lon": -3.56474,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "EN_CONSTRUCCION",
@@ -1631,7 +1631,7 @@
      "url": "https://brainsre.news/arcadia-residencial-vivienda-protegida-cooperativa-los-berrocales/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Primera cooperativa de vivienda protegida de Los Berrocales (fase 1). Todas con terraza, garaje y trastero. Disponibilidad sin confirmar.",
    "ejemplo": false,
    "id": "arcadia-berrocales",
@@ -1643,8 +1643,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Ahijones",
    "direccion": null,
-   "lat": 40.39178,
-   "lon": -3.56587,
+   "lat": 40.39138,
+   "lon": -3.56617,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "EN_VENTA",
@@ -1691,7 +1691,7 @@
      "url": "https://www.idealista.com/pro/servicoop/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Parcela en la etapa 2 de Los Ahijones.",
    "ejemplo": false,
    "id": "terrazas-zurbaran",
@@ -1703,8 +1703,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Ahijones",
    "direccion": null,
-   "lat": 40.38839,
-   "lon": -3.57145,
+   "lat": 40.38848,
+   "lon": -3.57095,
    "ubicacionAproximada": true,
    "regimen": "VPPB · cooperativa",
    "estado": "EN_VENTA",
@@ -1763,7 +1763,7 @@
      "url": "https://ahijoneshoy.es/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "A la venta sin precio publicado.",
    "ejemplo": false,
    "id": "ahijones-impulsa",
@@ -1828,7 +1828,7 @@
      "url": "https://www.fotocasa.es/en/buy/home/new-home/valdemoro/20609131/187904058"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Obras iniciadas. Urbanización privada con zonas comunes, junto al Hospital Infanta Elena.",
    "ejemplo": false,
    "id": "diverso-valdemoro",
@@ -1875,7 +1875,7 @@
      "url": "https://brainsre.news/cima-proyectos-ora-los-sauces-160-vppl-torrejon/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Estado comercial sin confirmar: consulta con la promotora.",
    "ejemplo": false,
    "id": "ora-los-sauces",
@@ -1957,7 +1957,7 @@
      "url": "https://ayto-cobena.org/media/tbzn5kkv/carta-comercial-nidavia-cobeña.pdf"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Documento de 2025; hubo un tramo reservado a jóvenes de Cobeña. Disponibilidad actual sin confirmar.",
    "ejemplo": false,
    "id": "nidavia-cobena",
@@ -2011,7 +2011,7 @@
      "url": "https://brainsre.news/?p=184019"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Disponibilidad actual sin confirmar.",
    "ejemplo": false,
    "id": "cooper-arpo-pozuelo",
@@ -2023,8 +2023,8 @@
    "distrito": null,
    "barrio": null,
    "direccion": null,
-   "lat": 40.39812,
-   "lon": -3.99505,
+   "lat": 40.39839,
+   "lon": -3.99547,
    "ubicacionAproximada": true,
    "regimen": "VPPB",
    "estado": "PREVISTA",
@@ -2058,7 +2058,7 @@
      "url": "https://brainsre.news/grupo-fogesa-compra-terreno-brunete-225-viviendas/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "nova-brunete",
@@ -2070,8 +2070,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Cerros",
    "direccion": null,
-   "lat": 40.40012,
-   "lon": -3.56405,
+   "lat": 40.40039,
+   "lon": -3.56447,
    "ubicacionAproximada": true,
    "regimen": "VPPL",
    "estado": "PREVISTA",
@@ -2105,7 +2105,7 @@
      "url": "https://brainsre.news/?p=319282"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "ibosa-los-cerros-vppl",
@@ -2117,8 +2117,8 @@
    "distrito": "Vicálvaro",
    "barrio": "Los Cerros",
    "direccion": null,
-   "lat": 40.40876,
-   "lon": -3.56882,
+   "lat": 40.4049,
+   "lon": -3.56778,
    "ubicacionAproximada": true,
    "regimen": "VPPB · cooperativa",
    "estado": "PREVISTA",
@@ -2152,7 +2152,7 @@
      "url": "https://brainsre.news/grupo-ibosa-adquiere-582-viviendas-asequibles-madrid/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "ibosa-los-cerros-vppb",
@@ -2195,7 +2195,7 @@
      "url": "https://brainsre.news/valdecarros-madrid/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "valdecarros-ibosa",
@@ -2207,8 +2207,8 @@
    "distrito": "Villa de Vallecas",
    "barrio": "Valdecarros",
    "direccion": null,
-   "lat": 40.35436,
-   "lon": -3.60758,
+   "lat": 40.35403,
+   "lon": -3.60721,
    "ubicacionAproximada": true,
    "regimen": "VPPL · cooperativa",
    "estado": "EN_VENTA",
@@ -2246,7 +2246,7 @@
      "url": "https://brainsre.news/valdecarros-madrid/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Cooptima tiene unas 210 viviendas con licencia en Valdecarros. Disponibilidad sin confirmar: pregunta a la gestora.",
    "ejemplo": false,
    "id": "vega-valdecarros",
@@ -2322,7 +2322,7 @@
      "url": "https://www.idealista.com/news/node/797463"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "Una de las últimas parcelas de VPPB de Valdebebas. Todas con terraza, garaje y trastero; suelo radiante y aerotermia. Sobre todo pisos de 3, 4 y 5 dormitorios. Disponibilidad sin confirmar: pregunta a Libra.",
    "ejemplo": false,
    "id": "arroyo-valdebebas",
@@ -2382,7 +2382,7 @@
      "url": "https://brainsre.news/madrid-nuevo-norte-chamartin-vivienda-oficinas/"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": null,
    "ejemplo": false,
    "id": "mnn-las-tablas-oeste",
@@ -2436,7 +2436,7 @@
      "url": "https://madridinforma.eldiario.es/?p=38421"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "El barrio con más viviendas de Madrid Nuevo Norte. Habrá ampliación de la Línea 1 de Metro.",
    "ejemplo": false,
    "id": "mnn-malmea",
@@ -2483,12 +2483,1906 @@
      "url": "https://madridinforma.eldiario.es/?p=59987"
     }
    ],
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-09",
    "notas": "8.600 viviendas en total, el 54 % con algún tipo de protección (unas 4.600). En el borde oeste de Alcobendas, junto al límite con Madrid. Zona A de precios.",
    "ejemplo": false,
    "id": "valgrande-alcobendas",
    "nombre": "Valgrande – Los Carriles",
    "municipio": "Alcobendas"
+  },
+  {
+   "promotora": "Víveme (gestora)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Berrocales",
+   "direccion": "Avenida Provisional Ahijones, 176",
+   "lat": 40.38238,
+   "lon": -3.56317,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_CONSTRUCCION",
+   "numViviendas": 77,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 1,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": 233728,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 233728,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [
+    {
+     "tipo": "Inicio de obras",
+     "fecha": "2026-04",
+     "confirmada": true,
+     "nota": null
+    },
+    {
+     "tipo": "Entrega de llaves",
+     "fecha": "2028-06",
+     "confirmada": false,
+     "nota": "Primer semestre de 2028"
+    }
+   ],
+   "web": "https://www.tupisoenberrocales.es/",
+   "fuentes": [
+    {
+     "titulo": "Víveme - Víve Berrocales Etapa 1",
+     "url": "https://www.tupisoenberrocales.es/"
+    },
+    {
+     "titulo": "Idealista - Víve Berrocales Etapa 1",
+     "url": "https://www.idealista.com/obra-nueva/109576629/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Solo quedan viviendas de 1 dormitorio (en planta o bajos con zona exterior).",
+   "ejemplo": false,
+   "id": "vive-berrocales-etapa1",
+   "nombre": "Víve Berrocales Etapa 1",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Cerezos de la Vera S. Coop. (gestora Víveme)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Berrocales",
+   "direccion": null,
+   "lat": 40.37948,
+   "lon": -3.56795,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 29,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [
+    "Piscina",
+    "Zona infantil",
+    "Zonas verdes",
+    "Local comunitario"
+   ],
+   "garaje": true,
+   "plazasGaraje": null,
+   "garajeNota": "1 o 2 plazas según tipología",
+   "trastero": true,
+   "solicitable": true,
+   "soloPMR": true,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": 296404,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 296404,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Solo queda una vivienda adaptada (discapacidad de al menos el 33 %)",
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": "https://www.pisoenberrocales.es/",
+   "fuentes": [
+    {
+     "titulo": "Víveme - Víve Berrocales",
+     "url": "https://www.pisoenberrocales.es/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "vive-berrocales",
+   "nombre": "Víve Berrocales (Cerezos de la Vera)",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Víveme (gestora)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Berrocales",
+   "direccion": null,
+   "lat": 40.37839,
+   "lon": -3.56247,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 54,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": true,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": true,
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": "https://www.viveme.es/promociones-viviendas-en-venta/madrid/los-berrocales",
+   "fuentes": [
+    {
+     "titulo": "Víveme - Los Berrocales",
+     "url": "https://www.viveme.es/promociones-viviendas-en-venta/madrid/los-berrocales"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Segunda fase en comercialización. Alta calificación energética.",
+   "ejemplo": false,
+   "id": "vive-berrocales-etapa2",
+   "nombre": "Víve Berrocales Etapa II",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Sinergia24 (gestora)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Berrocales",
+   "direccion": "Avenida Provisional Ahijones Berrocales Uno, 104",
+   "lat": 40.3829,
+   "lon": -3.56578,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 79,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 4,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 309430,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - VPO en Los Berrocales",
+     "url": "https://www.idealista.com/venta-obranueva/madrid/vicalvaro/los-berrocales/con-vpo/?ordenado-por=precios-asc"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "oasis-berrocales",
+   "nombre": "Oasis Berrocales",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Grupo Ibosa (gestora)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Berrocales",
+   "direccion": "Urbanización Residencial Serpens",
+   "lat": 40.37467,
+   "lon": -3.56776,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - VPO en Los Berrocales",
+     "url": "https://www.idealista.com/venta-obranueva/madrid/vicalvaro/los-berrocales/con-vpo/?ordenado-por=precios-asc"
+    },
+    {
+     "titulo": "Ibosa - cooperativas en Los Berrocales",
+     "url": "https://tuviviendaenberrocales.com/cooperativa-berrocales/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Ibosa presenta dos proyectos nuevos de VPPL. También tiene las cooperativas Residencial Albali y Residencial Sextans (VPPB) en Los Berrocales.",
+   "ejemplo": false,
+   "id": "ibosa-serpens-berrocales",
+   "nombre": "Ibosa – proyectos VPPL en Los Berrocales (Serpens)",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Serprocol (gestora)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Berrocales",
+   "direccion": null,
+   "lat": 40.38206,
+   "lon": -3.55936,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": true,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": true,
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": "https://www.serprocolinmobiliaria.com/viviendas-en-curso/el-brezal-de-los-berrocales/",
+   "fuentes": [
+    {
+     "titulo": "Serprocol - El Brezal",
+     "url": "https://www.serprocolinmobiliaria.com/viviendas-en-curso/el-brezal-de-los-berrocales/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Bajos con jardín privado, viviendas en altura y áticos con terraza. Garaje y trastero incluidos.",
+   "ejemplo": false,
+   "id": "el-brezal-berrocales",
+   "nombre": "Residencial El Brezal de Los Berrocales",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Aurora Homes (gestora)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": null,
+   "lat": 40.39667,
+   "lon": -3.56976,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 85,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": true,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": true,
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 249208,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": "https://aurora-homes.es/promociones/micelia-obra-nueva-los-cerros/",
+   "fuentes": [
+    {
+     "titulo": "Aurora Homes - Micelia",
+     "url": "https://aurora-homes.es/promociones/micelia-obra-nueva-los-cerros/"
+    },
+    {
+     "titulo": "Idealista - Vicálvaro",
+     "url": "https://www.idealista.com/venta-obranueva/madrid/vicalvaro/?ordenado-por=precios-asc"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Etapa 2 de Los Cerros, con zonas comunes.",
+   "ejemplo": false,
+   "id": "micelia-los-cerros",
+   "nombre": "Micelia",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Aurora Homes (gestora)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": null,
+   "lat": 40.40406,
+   "lon": -3.56136,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 107,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [
+    "Parque infantil",
+    "Zonas verdes"
+   ],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 5,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Aurora Homes - Pisos en Los Cerros",
+     "url": "https://aurora-homes.es/pisos-en-los-cerros/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Disponibilidad sin confirmar.",
+   "ejemplo": false,
+   "id": "talias-los-cerros",
+   "nombre": "Talias",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Aurora Homes (gestora)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": null,
+   "lat": 40.40429,
+   "lon": -3.57255,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 67,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [
+    "Piscina",
+    "Jardines"
+   ],
+   "garaje": true,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": true,
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 5,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Aurora Homes - Pisos en Los Cerros",
+     "url": "https://aurora-homes.es/pisos-en-los-cerros/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Todas con terraza.",
+   "ejemplo": false,
+   "id": "menfis-los-cerros",
+   "nombre": "Menfis",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Vía Serena / Novogar",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": "Los Cerros, 379",
+   "lat": 40.39657,
+   "lon": -3.56445,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 146,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 259420,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [
+    {
+     "tipo": "Entrega de llaves",
+     "fecha": "2029",
+     "confirmada": false,
+     "nota": null
+    }
+   ],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - VPO en Los Cerros",
+     "url": "https://www.idealista.com/venta-obranueva/madrid/vicalvaro/los-cerros/con-vpo/?ordenado-por=precios-asc"
+    },
+    {
+     "titulo": "Estatenearme - Nivaria Escala",
+     "url": "https://spain.estatenearme.com/es/madrid/city/madrid/sale/complexes/property/nivaria-escala"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "nivaria-escala",
+   "nombre": "Nivaria Escala",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Novogar",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": null,
+   "lat": 40.40773,
+   "lon": -3.56521,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": 289685,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 289685,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - VPO en Los Cerros",
+     "url": "https://www.idealista.com/venta-obranueva/madrid/vicalvaro/los-cerros/con-vpo/?ordenado-por=precios-asc"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Más del 90 % comercializado y suelo ya comprado por la cooperativa: quedan pocas.",
+   "ejemplo": false,
+   "id": "enea-mistral",
+   "nombre": "Enea Mistral",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Asentis (gestora)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": null,
+   "lat": 40.39899,
+   "lon": -3.57219,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 181,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": 244900,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 244900,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 5,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - VPO en Madrid",
+     "url": "https://www.idealista.com/venta-obranueva/madrid-madrid/con-tipo-de-casa-pisos,vpo/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Asentis la presenta como su próxima promoción en Los Cerros; ya hay precio anunciado.",
+   "ejemplo": false,
+   "id": "los-cerros-horizon",
+   "nombre": "Los Cerros Horizon",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Asentis (gestora)",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.446,
+   "lon": -4.004,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "INSCRIPCION_ABIERTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [],
+   "precioDesde": 321300,
+   "precioHasta": 341500,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - Villanueva de la Cañada",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid/villanueva-de-la-canada"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Plazo abierto sin fecha de cierre (verificado el 6/11/2026).",
+   "ejemplo": false,
+   "id": "villanueva-horizon-ii",
+   "nombre": "Villanueva Horizon II",
+   "municipio": "Villanueva de la Cañada"
+  },
+  {
+   "promotora": "Asentis (gestora)",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.44803,
+   "lon": -4.00621,
+   "ubicacionAproximada": true,
+   "regimen": "Vivienda protegida · cooperativa",
+   "estado": "INSCRIPCION_ABIERTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [],
+   "precioDesde": 314200,
+   "precioHasta": 314600,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - Villanueva de la Cañada",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid/villanueva-de-la-canada"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Plazo abierto sin fecha de cierre (verificado el 6/11/2026).",
+   "ejemplo": false,
+   "id": "villanueva-horizon",
+   "nombre": "Villanueva Horizon",
+   "municipio": "Villanueva de la Cañada"
+  },
+  {
+   "promotora": "Libra Gestión de Proyectos (gestora)",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.493,
+   "lon": -3.873,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 29,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [
+    "Piscina",
+    "Pádel",
+    "Área infantil"
+   ],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 4,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": "https://libragp.com/nueva-promocion-de-vivienda-protegida-en-las-rozas/",
+   "fuentes": [
+    {
+     "titulo": "Libra - Residencial Miaccum",
+     "url": "https://libragp.com/nueva-promocion-de-vivienda-protegida-en-las-rozas/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Chalés unifamiliares de 4 dormitorios con jardín privado. Zona A de precios.",
+   "ejemplo": false,
+   "id": "miaccum-las-rozas",
+   "nombre": "Residencial Miaccum",
+   "municipio": "Las Rozas de Madrid"
+  },
+  {
+   "promotora": "Horizon Gestora de Cooperativas",
+   "distrito": null,
+   "barrio": "La Dehesa - El Pinar",
+   "direccion": "Calle del Arcángel Gabriel, 27",
+   "lat": 40.289,
+   "lon": -4.014,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 17,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": 260192,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 260192,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Yaencontre - Navalcarnero",
+     "url": "https://www.yaencontre.com/venta/pisos/navalcarnero"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Áticos con terraza de más de 70 m² y bajos con jardín de hasta 120 m².",
+   "ejemplo": false,
+   "id": "horizon-jardines-navalcarnero",
+   "nombre": "Horizon Jardines de Navalcarnero",
+   "municipio": "Navalcarnero"
+  },
+  {
+   "promotora": null,
+   "distrito": null,
+   "barrio": "El Olivar de Nuevo Brunete",
+   "direccion": null,
+   "lat": 40.4029,
+   "lon": -3.99878,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 4,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - VPO en Madrid provincia",
+     "url": "https://www.idealista.com/venta-obranueva/madrid-provincia/con-vpo/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "selene-brunete",
+   "nombre": "Selene",
+   "municipio": "Brunete"
+  },
+  {
+   "promotora": "TAU Gestión de Cooperativas / CONCOVI (Cooperopen)",
+   "distrito": null,
+   "barrio": "Sector S-6 Cantarranas",
+   "direccion": null,
+   "lat": 40.159,
+   "lon": -3.62,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB, VPPL y libre · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 391,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 168200,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 5,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "CONCOVI - 391 viviendas en Ciempozuelos",
+     "url": "https://concovi.org/concovi-impulsa-el-desarrollo-de-391-viviendas-en-ciempozuelos/"
+    },
+    {
+     "titulo": "Idealista - Residencial Ciempozuelos",
+     "url": "https://www.idealista.com/obra-nueva/109213839/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Precio desde 168.200 € + IVA. Mezcla viviendas VPPB, VPPL y libres; la inscripción se canaliza por Cooperopen.",
+   "ejemplo": false,
+   "id": "residencial-ciempozuelos",
+   "nombre": "Residencial Ciempozuelos (S-6 Cantarranas)",
+   "municipio": "Ciempozuelos"
+  },
+  {
+   "promotora": "Citara Desarrollos y Proyectos",
+   "distrito": null,
+   "barrio": "Centro",
+   "direccion": "Avenida de Europa, 2",
+   "lat": 40.3,
+   "lon": -3.438,
+   "ubicacionAproximada": true,
+   "regimen": "Vivienda protegida · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 48,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - VPPL en Arganda",
+     "url": "https://www.idealista.com/buscar/venta-viviendas/arganda-madrid/viviendas_vppl/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": "Cerca del hospital. Precio de coste en cooperativa.",
+   "ejemplo": false,
+   "id": "arganda-48-coop",
+   "nombre": "48 viviendas protegidas en cooperativa (Arganda)",
+   "municipio": "Arganda del Rey"
+  },
+  {
+   "promotora": "Cooper by Gestilar",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.49503,
+   "lon": -3.87521,
+   "ubicacionAproximada": true,
+   "regimen": "Vivienda protegida y libre · cooperativa",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "En fase de valoración: hay lista de interesados preferentes en la web de Gestilar.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Gestilar - Cooper Las Rozas",
+     "url": "https://www.gestilar.com/es/cooper-lasrozas"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "cooper-las-rozas",
+   "nombre": "Cooper Las Rozas",
+   "municipio": "Las Rozas de Madrid"
+  },
+  {
+   "promotora": "Armando Colectivo (vía Lacooop)",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.473,
+   "lon": -3.872,
+   "ubicacionAproximada": true,
+   "regimen": "Vivienda protegida · cooperativa",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Anunciado como próximo lanzamiento; 3 dormitorios entre 225.000 y 250.000 €.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Lacooop - Las Rozas y Majadahonda",
+     "url": "https://lacooop.com/marketplace/obra-nueva/las-rozas/"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "majadahonda-colectivo",
+   "nombre": "Próximo lanzamiento de vivienda protegida en Majadahonda",
+   "municipio": "Majadahonda"
+  },
+  {
+   "promotora": "Ginkgo Gestión",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.659,
+   "lon": -3.765,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB",
+   "estado": "PREVISTA",
+   "numViviendas": 20,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "En preparación según Piso Propio; sin fecha de comercialización publicada.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 5,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "sabinares-colmenar",
+   "nombre": "Villas de los Sabinares",
+   "municipio": "Colmenar Viejo"
+  },
+  {
+   "promotora": "Grupo Roca",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.58603,
+   "lon": -4.13021,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB",
+   "estado": "PREVISTA",
+   "numViviendas": 105,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "En preparación según Piso Propio; sin fecha de comercialización publicada.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 5,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "roca-el-escorial",
+   "nombre": "Futuro Residencial en El Escorial",
+   "municipio": "El Escorial"
+  },
+  {
+   "promotora": "Grupo Roca",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.39467,
+   "lon": -4.00076,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB",
+   "estado": "PREVISTA",
+   "numViviendas": 325,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "En preparación según Piso Propio; sin fecha de comercialización publicada.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 5,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "roca-brunete",
+   "nombre": "Nuevo Residencial en Brunete",
+   "municipio": "Brunete"
+  },
+  {
+   "promotora": "Cooptima",
+   "distrito": "Villa de Vallecas",
+   "barrio": "Valdecarros",
+   "direccion": null,
+   "lat": 40.34901,
+   "lon": -3.60474,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "En preparación según Piso Propio; sin fecha de comercialización publicada.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "perseo-valdecarros",
+   "nombre": "Perseo Valdecarros",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Prygesa",
+   "distrito": "Villa de Vallecas",
+   "barrio": "Valdecarros",
+   "direccion": null,
+   "lat": 40.35438,
+   "lon": -3.60317,
+   "ubicacionAproximada": true,
+   "regimen": "Vivienda protegida",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Próxima comercialización según Prygesa; sin fecha.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Prygesa - Valdecarros",
+     "url": "https://www.prygesa.es/obra-nueva/madrid/vallecas/valdecarros"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "prygesa-valdecarros",
+   "nombre": "Valdecarros (Prygesa)",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Único Homes",
+   "distrito": "Villa de Vallecas",
+   "barrio": "Valdecarros",
+   "direccion": null,
+   "lat": 40.35148,
+   "lon": -3.60795,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB y VPPL · cooperativa",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "En preparación según Piso Propio; sin fecha de comercialización publicada.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "unico-valdecarros",
+   "nombre": "Único Homes Valdecarros (lotes VPPL y VPPB)",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Único Homes",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Ahijones",
+   "direccion": null,
+   "lat": 40.38739,
+   "lon": -3.56547,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "En preparación según Piso Propio; sin fecha de comercialización publicada.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "unico-ahijones",
+   "nombre": "Único Homes Los Ahijones",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Único Homes",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": null,
+   "lat": 40.40071,
+   "lon": -3.56114,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "En preparación según Piso Propio; sin fecha de comercialización publicada.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "unico-los-cerros",
+   "nombre": "Único Homes Los Cerros",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Único Homes",
+   "distrito": null,
+   "barrio": "Retamar de la Huerta",
+   "direccion": null,
+   "lat": 40.367,
+   "lon": -3.857,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "En preparación según Piso Propio; sin fecha de comercialización publicada.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "unico-retamar",
+   "nombre": "Único Homes Retamar de la Huerta",
+   "municipio": "Alcorcón"
+  },
+  {
+   "promotora": "Sinergia24",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.44301,
+   "lon": -4.00374,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "En preparación según Piso Propio; sin fecha de comercialización publicada.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "oasis-villanueva",
+   "nombre": "Oasis Villanueva de la Cañada",
+   "municipio": "Villanueva de la Cañada"
+  },
+  {
+   "promotora": "Cooperativa La Estación de Ciempozuelos",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.16103,
+   "lon": -3.62221,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB · cooperativa",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Sin convocatoria anunciada según Piso Propio.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 5,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "ciempozuelos-r6",
+   "nombre": "R6 La Estación",
+   "municipio": "Ciempozuelos"
+  },
+  {
+   "promotora": "Libra Gestión de Proyectos",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Ahijones",
+   "direccion": null,
+   "lat": 40.3919,
+   "lon": -3.56878,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Sin convocatoria anunciada según Piso Propio.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "parque-enebro-2",
+   "nombre": "Parque del Enebro 2",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": null,
+   "distrito": "Vicálvaro",
+   "barrio": "Los Ahijones",
+   "direccion": null,
+   "lat": 40.38367,
+   "lon": -3.57076,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Sin convocatoria anunciada según Piso Propio.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "ora-los-ahijones",
+   "nombre": "ORA Los Ahijones",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Gesbro",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.29103,
+   "lon": -4.01621,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Sin convocatoria anunciada según Piso Propio.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Nacionalidad española o residencia legal"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ],
+   "actualizado": "2026-12-09",
+   "notas": null,
+   "ejemplo": false,
+   "id": "diverso-navalcarnero-iv",
+   "nombre": "Diverso Navalcarnero IV",
+   "municipio": "Navalcarnero"
   }
  ]
 }
