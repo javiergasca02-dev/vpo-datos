@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+"""Comprueba promociones.json antes de subirlo.
+
+Uso:  python3 validar.py            (devuelve código 1 si hay errores)
+
+Revisa: JSON válido, campos obligatorios, estados permitidos, fechas con
+formato AAAA, AAAA-MM o AAAA-MM-DD, ids únicos, que no haya nada de
+alquiler en el régimen, y que cada punto (lat, lon) caiga dentro de su zona de
+zonas.geojson. Solo usa la librería estándar.
+"""
+import json
+import re
+import sys
+
+ESTADOS = {"PREVISTA", "INSCRIPCION_ABIERTA", "INSCRIPCION_CERRADA", "EN_VENTA",
+           "EN_CONSTRUCCION", "AGOTADA", "ENTREGADA"}
+OBLIGATORIOS = ["id", "nombre", "municipio", "estado"]
+FECHA = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
+
+
+def dentro(lon, lat, anillo):
+    """Punto en polígono (ray casting)."""
+    c = False
+    j = len(anillo) - 1
+    for i in range(len(anillo)):
+        xi, yi = anillo[i]
+        xj, yj = anillo[j]
+        if (yi > lat) != (yj > lat) and lon < (xj - xi) * (lat - yi) / (yj - yi) + xi:
+            c = not c
+        j = i
+    return c
+
+
+def en_zona(lon, lat, geom):
+    polis = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
+    for p in polis:
+        if dentro(lon, lat, p[0]) and not any(dentro(lon, lat, h) for h in p[1:]):
+            return True
+    return False
+
+
+def main():
+    errores = []
+    datos = json.load(open("promociones.json", encoding="utf-8"))
+    zonas = {f["properties"]["clave"]: f["geometry"]
+             for f in json.load(open("zonas.geojson", encoding="utf-8"))["features"]}
+    if not FECHA.match(datos.get("actualizado") or ""):
+        errores.append("'actualizado' falta o no tiene formato AAAA-MM-DD")
+    vistos = set()
+    for p in datos.get("promociones", []):
+        pid = p.get("id", "?")
+        for c in OBLIGATORIOS:
+            if not p.get(c):
+                errores.append(f"{pid}: falta '{c}'")
+        if pid in vistos:
+            errores.append(f"{pid}: id repetido")
+        vistos.add(pid)
+        if p.get("estado") not in ESTADOS:
+            errores.append(f"{pid}: estado '{p.get('estado')}' no válido")
+        if "alquiler" in ((p.get("regimen") or "") + " " + p.get("nombre", "")).lower():
+            # El usuario solo quiere COMPRA (ni alquiler ni opción a compra).
+            errores.append(f"{pid}: el régimen o el nombre es de alquiler (solo se admiten promociones de compra)")
+        for f in p.get("fechas", []):
+            if not FECHA.match(f.get("fecha", "")):
+                errores.append(f"{pid}: fecha mal escrita '{f.get('fecha')}'")
+        if p.get("solicitudPrevista") and not FECHA.match(p["solicitudPrevista"]):
+            errores.append(f"{pid}: solicitudPrevista mal escrita")
+        clave = f"Madrid · {p.get('distrito')}" if p.get("municipio") == "Madrid" else p.get("municipio")
+        if clave not in zonas:
+            errores.append(f"{pid}: zona '{clave}' no existe en zonas.geojson (¿distrito o municipio mal escrito?)")
+        elif p.get("lat") is None or p.get("lon") is None:
+            errores.append(f"{pid}: faltan lat/lon")
+        elif not en_zona(p["lon"], p["lat"], zonas[clave]):
+            errores.append(f"{pid}: el punto ({p['lat']}, {p['lon']}) cae fuera de '{clave}'")
+    total = len(datos.get("promociones", []))
+    if errores:
+        print(f"{len(errores)} error(es) en {total} promociones:")
+        print("\n".join("  - " + e for e in errores))
+        sys.exit(1)
+    print(f"OK: {total} promociones válidas (actualizado {datos['actualizado']}).")
+
+
+if __name__ == "__main__":
+    main()
