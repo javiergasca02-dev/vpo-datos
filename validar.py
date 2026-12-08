@@ -60,6 +60,9 @@ def main():
         if "alquiler" in ((p.get("regimen") or "") + " " + p.get("nombre", "")).lower():
             # El usuario solo quiere COMPRA (ni alquiler ni opción a compra).
             errores.append(f"{pid}: el régimen o el nombre es de alquiler (solo se admiten promociones de compra)")
+        for h in p.get("historial", []):
+            if not FECHA.match(h.get("fecha", "")) or not h.get("cambio"):
+                errores.append(f"{pid}: entrada de historial mal escrita {h}")
         for f in p.get("fechas", []):
             if not FECHA.match(f.get("fecha", "")):
                 errores.append(f"{pid}: fecha mal escrita '{f.get('fecha')}'")
@@ -72,12 +75,38 @@ def main():
             errores.append(f"{pid}: faltan lat/lon")
         elif not en_zona(p["lon"], p["lat"], zonas[clave]):
             errores.append(f"{pid}: el punto ({p['lat']}, {p['lon']}) cae fuera de '{clave}'")
+    # ---- noticias.json ----
+    TIPOS = {"PROMOCION", "FECHAS", "PLAN", "REQUISITOS", "PRECIOS_AYUDAS"}
+    noticias = json.load(open("noticias.json", encoding="utf-8"))
+    if not FECHA.match(noticias.get("actualizado") or ""):
+        errores.append("noticias.json: 'actualizado' falta o está mal escrito")
+    ids_n = set()
+    for n in noticias.get("noticias", []):
+        nid = n.get("id", "?")
+        for c in ["id", "fecha", "titulo", "resumen", "tipo"]:
+            if not n.get(c):
+                errores.append(f"noticia {nid}: falta '{c}'")
+        if nid in ids_n:
+            errores.append(f"noticia {nid}: id repetido")
+        ids_n.add(nid)
+        if not FECHA.match(n.get("fecha") or ""):
+            errores.append(f"noticia {nid}: fecha mal escrita")
+        if n.get("tipo") not in TIPOS:
+            errores.append(f"noticia {nid}: tipo '{n.get('tipo')}' no válido")
+        if n.get("zona") and n["zona"] not in zonas:
+            errores.append(f"noticia {nid}: zona '{n['zona']}' no existe")
+        if n.get("promocionId") and n["promocionId"] not in vistos:
+            errores.append(f"noticia {nid}: promocionId '{n['promocionId']}' no existe")
+        if not n.get("fuentes"):
+            errores.append(f"noticia {nid}: sin fuentes")
+        if "alquiler" in (n.get("titulo") or "").lower():
+            errores.append(f"noticia {nid}: es de alquiler (solo compra)")
     total = len(datos.get("promociones", []))
     if errores:
         print(f"{len(errores)} error(es) en {total} promociones:")
         print("\n".join("  - " + e for e in errores))
         sys.exit(1)
-    print(f"OK: {total} promociones válidas (actualizado {datos['actualizado']}).")
+    print(f"OK: {total} promociones y {len(ids_n)} noticias válidas (actualizado {datos['actualizado']}).")
 
 
 if __name__ == "__main__":

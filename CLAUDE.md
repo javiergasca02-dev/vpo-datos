@@ -55,13 +55,42 @@ Campos (lo que no se sepa va a `null` o lista vacía; NO inventar datos):
 | fuentes | lista de `{titulo, url}`: SIEMPRE al menos una |
 | actualizado | fecha en que se revisó esa promoción |
 | notas | texto libre |
+| preinscripcion, capitalSocial | euros que se pagan al apuntarse a la cooperativa (si se sabe) |
+| historial | lista de `{fecha, cambio}`: AÑADIR una entrada cada vez que cambie algo importante (estado, solicitable, precio, fecha prevista). No borrar entradas |
 | ejemplo | siempre `false` |
+
+## Noticias (`noticias.json`)
+
+```
+{"actualizado": "AAAA-MM-DD", "noticias": [ { ... } ]}
+```
+
+Pestaña "Novedades" de la app. Noticias de internet sobre vivienda protegida
+EN VENTA en la Comunidad de Madrid: promociones anunciadas, aperturas o
+cierres de plazos, planes urbanísticos, cambios de requisitos, precios y
+ayudas. Nada de alquiler.
+
+| campo | qué es |
+|---|---|
+| id | único, minúsculas con guiones |
+| fecha | fecha de la noticia (`AAAA-MM-DD`, o `AAAA-MM` si no se sabe el día) |
+| titulo | titular corto escrito con tus palabras |
+| resumen | 1–2 frases con tus palabras (no copiar el texto de la noticia) |
+| tipo | `PROMOCION`, `FECHAS`, `PLAN`, `REQUISITOS`, `PRECIOS_AYUDAS` |
+| zona | clave de `zonas.geojson` (`Madrid · Vicálvaro`, `Getafe`...) o `null` si es general |
+| promocionId | id de la promoción relacionada en promociones.json, o `null` |
+| fuentes | lista de `{titulo, url}`, al menos una |
+
+Ordenadas de más nueva a más antigua. Borrar las de más de 12 meses.
 
 ## Al actualizar
 
 1. Revisar las promociones existentes: estado, si siguen abiertas, precios,
    fechas nuevas (sobre todo `solicitudPrevista` de las previstas).
 2. Buscar promociones nuevas de compra (fuentes en `README.md`).
-3. Poner la fecha de hoy en `actualizado` (arriba) y en cada promoción tocada.
-4. `python3 validar.py` debe decir OK antes de hacer commit.
-5. Commit en `main` con un mensaje que resuma los cambios en español.
+3. Añadir a `noticias.json` las noticias nuevas encontradas y, en cada
+   promoción que cambie, una entrada en su `historial`.
+4. Poner la fecha de hoy en `actualizado` (arriba, en los dos archivos) y en
+   cada promoción tocada.
+5. `python3 validar.py` debe decir OK antes de hacer commit.
+6. Commit en `main` con un mensaje que resuma los cambios en español.

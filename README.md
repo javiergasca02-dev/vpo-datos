@@ -6,6 +6,7 @@ app personal *VPO Madrid*. Se revisan y amplían cada semana.
 - `promociones.json`: las promociones (formato en `CLAUDE.md`).
 - `zonas.geojson`: límites de los 21 distritos de Madrid y los 178
   municipios de la Comunidad (para comprobar coordenadas).
+- `noticias.json`: noticias para la pestaña Novedades.
 - `validar.py`: comprobación antes de subir cambios.
 
 ## Fuentes útiles

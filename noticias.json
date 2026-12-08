@@ -1,0 +1,201 @@
+{
+ "actualizado": "2026-12-09",
+ "noticias": [
+  {
+   "id": "empadronamiento-10-anios",
+   "fecha": "2026-12-06",
+   "titulo": "Diez años de empadronamiento para comprar vivienda protegida",
+   "resumen": "La Comunidad de Madrid exigirá haber estado empadronado en la región al menos diez años para comprar vivienda protegida. Basta con que lo cumpla un miembro de la unidad familiar.",
+   "tipo": "REQUISITOS",
+   "zona": null,
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "Zarabanda - Diez años de empadronamiento",
+     "url": "https://zarabanda.info/vivienda-protegida-empadronamiento-bono-joven/"
+    },
+    {
+     "titulo": "Comunidad de Madrid - nota de prensa",
+     "url": "https://www.comunidad.madrid/press-releases/download/111884"
+    }
+   ]
+  },
+  {
+   "id": "asentis-1059-protegidas",
+   "fecha": "2026-11-28",
+   "titulo": "Asentis gestionará 1.059 viviendas protegidas en cooperativa",
+   "resumen": "La gestora prevé diez cooperativas de vivienda protegida en la Comunidad de Madrid, con precios desde unos 210.000 € y entregas entre 2027 y 2028.",
+   "tipo": "PROMOCION",
+   "zona": null,
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "Qué! - Asentis promoverá 3.600 viviendas",
+     "url": "https://www.que.es/2026/11/28/vivienda-asequible-madrid-asentis/"
+    }
+   ]
+  },
+  {
+   "id": "brunete-sorteo-cerrado",
+   "fecha": "2026-11-13",
+   "titulo": "Cerrada la inscripción del sorteo de 270 viviendas en Brunete",
+   "resumen": "Terminó el plazo para el sorteo de viviendas protegidas (VPPB y VPPL) del sector SR-5 Ensanche Sur.",
+   "tipo": "FECHAS",
+   "zona": "Brunete",
+   "promocionId": "brunete-sr5-sorteo",
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - VPO Madrid 2026",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ]
+  },
+  {
+   "id": "villanueva-horizon-ii-abierta",
+   "fecha": "2026-11-06",
+   "titulo": "Villanueva Horizon II, con plazo abierto",
+   "resumen": "Cooperativa VPPL de Asentis en Villanueva de la Cañada, con precios de unos 321.000 a 341.500 € y sin fecha de cierre.",
+   "tipo": "PROMOCION",
+   "zona": "Villanueva de la Cañada",
+   "promocionId": "villanueva-horizon-ii",
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - Villanueva de la Cañada",
+     "url": "https://pisopropio.es/vivienda-protegida/madrid/villanueva-de-la-canada"
+    }
+   ]
+  },
+  {
+   "id": "ibosa-avalmadrid-los-cerros",
+   "fecha": "2026-11",
+   "titulo": "Primera promoción protegida avalada por Avalmadrid: 67 VPPL en Los Cerros",
+   "resumen": "Avalmadrid y CaixaBank financian el suelo para que Grupo Ibosa construya 67 viviendas de precio limitado con garaje y trastero.",
+   "tipo": "PROMOCION",
+   "zona": "Madrid · Vicálvaro",
+   "promocionId": "ibosa-los-cerros-vppl",
+   "fuentes": [
+    {
+     "titulo": "Brainsre - Avalmadrid, CaixaBank e Ibosa",
+     "url": "https://brainsre.news/?p=319282"
+    }
+   ]
+  },
+  {
+   "id": "valenoso-cerrado",
+   "fecha": "2026-10-22",
+   "titulo": "Cerrado el plazo de las 108 VPPL de Valenoso (Boadilla)",
+   "resumen": "La empresa municipal de Boadilla cerró las solicitudes de esta promoción de venta con garaje y trastero.",
+   "tipo": "FECHAS",
+   "zona": "Boadilla del Monte",
+   "promocionId": "valenoso-boadilla",
+   "fuentes": [
+    {
+     "titulo": "Noroeste Madrid",
+     "url": "https://www.noroestemadrid.com/2026/09/abierto-el-plazo-de-solicitud-para-optar-a-las-108-viviendas-de-proteccion-publica-en-regimen-de-venta-en-valenoso"
+    }
+   ]
+  },
+  {
+   "id": "valdecarros-reparcelacion",
+   "fecha": "2026-09-24",
+   "titulo": "Aprobada la reparcelación de Valdecarros",
+   "resumen": "El mayor desarrollo de Madrid tendrá unas 51.600 viviendas, más de la mitad con algún tipo de protección. Las primeras empezarían a construirse a principios de 2027.",
+   "tipo": "PLAN",
+   "zona": "Madrid · Villa de Vallecas",
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "Brainsre - reparcelación de Valdecarros",
+     "url": "https://brainsre.news/?p=315088"
+    },
+    {
+     "titulo": "Brainsre - Valdecarros",
+     "url": "https://brainsre.news/valdecarros-madrid/"
+    }
+   ]
+  },
+  {
+   "id": "valgrande-plan-parcial",
+   "fecha": "2026-08-04",
+   "titulo": "Alcobendas aprueba el plan parcial de Valgrande (Los Carriles)",
+   "resumen": "Nuevo barrio de 8.600 viviendas, el 54 % protegidas, junto al límite con Madrid. Neinor y Culmia se quedan con la mayor parte del suelo protegido.",
+   "tipo": "PLAN",
+   "zona": "Alcobendas",
+   "promocionId": "valgrande-alcobendas",
+   "fuentes": [
+    {
+     "titulo": "Madrid Informa - Valgrande",
+     "url": "https://madridinforma.eldiario.es/?p=59987"
+    },
+    {
+     "titulo": "Brainsre - Neinor y Culmia",
+     "url": "https://brainsre.news/neinor-culmia-desbloquean-valgrande-los-carriles/"
+    }
+   ]
+  },
+  {
+   "id": "ley-medidas-urgentes",
+   "fecha": "2026-06-11",
+   "titulo": "Ley de medidas urgentes para aumentar la vivienda protegida",
+   "resumen": "La Comunidad aprueba una ley para construir más vivienda protegida y acortar plazos, dentro de su plan de choque 2026/27.",
+   "tipo": "REQUISITOS",
+   "zona": null,
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "BOE - Ley 2/2026",
+     "url": "https://boe.es/boe/dias/2026/07/28/pdfs/BOE-A-2026-16360.pdf"
+    }
+   ]
+  },
+  {
+   "id": "avalmadrid-10000",
+   "fecha": "2026-05-05",
+   "titulo": "Avales para promover hasta 10.000 viviendas protegidas",
+   "resumen": "Convenio de la Comunidad con Avalmadrid para movilizar hasta 500 millones en avales a promociones VPPB y VPPL.",
+   "tipo": "PRECIOS_AYUDAS",
+   "zona": null,
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "Comunidad de Madrid - Avalmadrid",
+     "url": "https://dnfqencmde1ig.cloudfront.net/press-releases/download/113417"
+    }
+   ]
+  },
+  {
+   "id": "vive-berrocales-obras",
+   "fecha": "2026-04",
+   "titulo": "Empiezan las obras de Víve Berrocales Etapa 1",
+   "resumen": "77 VPPL en cooperativa en Los Berrocales con entrega prevista en el primer semestre de 2028. Quedan pisos de 1 dormitorio.",
+   "tipo": "PROMOCION",
+   "zona": "Madrid · Vicálvaro",
+   "promocionId": "vive-berrocales-etapa1",
+   "fuentes": [
+    {
+     "titulo": "Víveme - Víve Berrocales Etapa 1",
+     "url": "https://www.tupisoenberrocales.es/"
+    }
+   ]
+  },
+  {
+   "id": "precios-maximos-2026",
+   "fecha": "2026-01-30",
+   "titulo": "Suben un 2,9 % los precios máximos de la vivienda protegida",
+   "resumen": "En Madrid capital (zona A) el máximo queda en 2.591,64 €/m² útil para VPPB y 2.983,03 €/m² para VPPL. Se actualiza cada enero con el IPC.",
+   "tipo": "PRECIOS_AYUDAS",
+   "zona": null,
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "Comunidad de Madrid - precios 2026",
+     "url": "https://www.comunidad.madrid/sites/default/files/doc/vivienda/viv_2026_precios_max_privada_todos_menos_d74_09.pdf"
+    },
+    {
+     "titulo": "Funciohouse - VPPL 2026",
+     "url": "https://funciohouse.com/blog/vppl-vivienda-precio-limitado-madrid/"
+    }
+   ]
+  }
+ ]
+}
