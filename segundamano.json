@@ -1,6 +1,26 @@
 {
- "actualizado": "2026-12-09",
- "anuncios": [],
+ "actualizado": "2026-12-10",
+ "anuncios": [
+  {
+   "id": "pinar-del-rey-bajo-m2re",
+   "fecha": "2026-12-10",
+   "titulo": "Bajo de 3 dormitorios en Pinar del Rey",
+   "zona": "Madrid · Hortaleza",
+   "barrio": "Pinar del Rey",
+   "regimen": null,
+   "m2": 107,
+   "m2Utiles": 77.39,
+   "dormitorios": 3,
+   "precioPedido": 228100,
+   "protegida": false,
+   "lat": 40.474,
+   "lon": -3.65,
+   "ubicacionAproximada": true,
+   "url": "https://www.fotocasa.es/en/buy/homes/madrid-capital/pinar-del-rey/l",
+   "fuente": "Fotocasa (M2 Real Estate)",
+   "nota": "Planta baja con acceso desde la calle, salón con cocina abierta y 1 baño. Ficha: 107 m²; texto: 77,39 m² útiles (≈2.947 €/m² útil, límite 3.183). Sin comisión de agencia. No se pudo abrir el anuncio individual: comprueba en el listado de Fotocasa que se entrega libre y que es vivienda (cédula)."
+  }
+ ],
  "edificios": [
   {
    "id": "arroyo-del-fresno-amenabar",

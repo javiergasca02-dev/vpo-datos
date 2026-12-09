@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -1161,6 +1161,10 @@
     {
      "fecha": "2026-12-09",
      "cambio": "Incluida en la app"
+    },
+    {
+     "fecha": "2026-12-10",
+     "cambio": "Publicado el listado provisional de solicitantes (2/12/2026)"
     }
    ],
    "solicitable": false,
@@ -1183,6 +1187,12 @@
      "fecha": "2026-10-22",
      "confirmada": true,
      "nota": null
+    },
+    {
+     "tipo": "Listado provisional publicado",
+     "fecha": "2026-12-02",
+     "confirmada": true,
+     "nota": "Junto con las bases, según Tu Vivienda Pública"
     }
    ],
    "web": null,
@@ -1196,8 +1206,8 @@
      "url": "https://viviendapublica.com/"
     }
    ],
-   "actualizado": "2026-12-09",
-   "notas": "Inscripción ya cerrada. Útil para seguir próximas convocatorias de la EMSV de Boadilla.",
+   "actualizado": "2026-12-10",
+   "notas": "Inscripción cerrada; el 2/12/2026 se publicó el listado provisional. Útil para seguir próximas convocatorias de la EMSV de Boadilla.",
    "ejemplo": false,
    "id": "valenoso-boadilla",
    "nombre": "108 VPPL en Valenoso",
@@ -4991,6 +5001,137 @@
    "id": "diverso-navalcarnero-iv",
    "nombre": "Diverso Navalcarnero IV",
    "municipio": "Navalcarnero"
+  },
+  {
+   "promotora": "Serprocol (gestora, cooperativa en preparación)",
+   "distrito": "Hortaleza",
+   "barrio": "Solana de Valdebebas",
+   "direccion": null,
+   "lat": 40.497,
+   "lon": -3.628,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa (y otras protegidas por definir)",
+   "estado": "PREVISTA",
+   "numViviendas": 637,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": true,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": true,
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-10",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "637 protegidas de 1.393 (422 del Ayuntamiento y 215 de propietarios privados). Sin convocatoria ni fecha; primeras entregas estimadas en 2028. Serprocol recoge interesados para una futura cooperativa VPPL mientras negocia suelo.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [],
+   "web": "https://www.serprocolinmobiliaria.com/proximamente/solana-de-valdebebas/",
+   "fuentes": [
+    {
+     "titulo": "Serprocol - Próximamente Solana de Valdebebas",
+     "url": "https://www.serprocolinmobiliaria.com/proximamente/solana-de-valdebebas/"
+    },
+    {
+     "titulo": "Funciohouse - Solana de Valdebebas: el suelo y la VPP",
+     "url": "https://funciohouse.com/blog/solana-valdebebas-viviendas/"
+    }
+   ],
+   "actualizado": "2026-12-10",
+   "notas": "Desarrollo nuevo junto a Valdebebas, en Hortaleza (zona A). Serprocol anuncia pisos VPPL de 2, 3 y 4 dormitorios con garaje, trastero y zonas comunes, aún sin suelo cerrado ni precios. No se sabe todavía si las protegidas del Ayuntamiento serán de venta o de alquiler. Precio máximo VPPL 2026: 2.983,03 €/m² útil.",
+   "ejemplo": false,
+   "id": "solana-valdebebas",
+   "nombre": "La Solana de Valdebebas",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Varias: cooperativas de CooperOpen, Ara Living y Libra Gestión anuncian proyectos",
+   "distrito": null,
+   "barrio": "Cerro del Baile (AR-2)",
+   "direccion": null,
+   "lat": 40.565,
+   "lon": -3.625,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL y VPPB · cooperativas",
+   "estado": "PREVISTA",
+   "numViviendas": 2198,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-10",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Urbanización empezada en junio de 2026; edificación estimada desde otoño de 2027 y entregas hacia finales de 2029. Sin convocatoria con fecha.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [
+    {
+     "tipo": "Inicio de obras de urbanización",
+     "fecha": "2026-06",
+     "confirmada": true,
+     "nota": null
+    },
+    {
+     "tipo": "Entrega prevista",
+     "fecha": "2029",
+     "confirmada": false,
+     "nota": "Estimación municipal"
+    }
+   ],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - Arrancan las obras de Cerro del Baile",
+     "url": "https://www.idealista.com/news/node/900697"
+    },
+    {
+     "titulo": "CooperOpen - Cerro del Baile",
+     "url": "https://cooperopen.org/san-sebastian-de-los-reyes"
+    },
+    {
+     "titulo": "La Mirada Norte - Pagos antes de llaves en Sanse",
+     "url": "https://www.lamiradanorte.com/la-paradoja-de-la-vivienda-protegida-en-sanse-hasta-180-000-euros-antes-de-tener-las-llaves"
+    },
+    {
+     "titulo": "Libra Gestión - promociones",
+     "url": "https://libragp.com/promociones/arroyo-de-valdebebas/"
+    }
+   ],
+   "actualizado": "2026-12-10",
+   "notas": "3.664 viviendas, 2.198 protegidas (1.480 VPPL y 718 VPPB). CooperOpen abre captación de interesados para una cooperativa (depósito de 3.000 € recuperable; mezcla libre y VPPL y menciona también cesión de uso y alquiler con opción a compra, que no interesan). Ara Living comercializa una cooperativa: según La Mirada Norte se piden ~40 % antes de llaves (ejemplo de 3 dormitorios a ~450.000 €). Libra lo lista como \"nueva promoción en proyecto\". Zona A.",
+   "ejemplo": false,
+   "id": "cerro-del-baile-sanse",
+   "nombre": "Cerro del Baile",
+   "municipio": "San Sebastián de los Reyes"
   }
  ]
 }

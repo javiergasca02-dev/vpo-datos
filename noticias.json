@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "noticias": [
   {
    "id": "empadronamiento-10-anios",
@@ -17,6 +17,21 @@
     {
      "titulo": "Comunidad de Madrid - nota de prensa",
      "url": "https://www.comunidad.madrid/press-releases/download/111884"
+    }
+   ]
+  },
+  {
+   "id": "valenoso-listado-provisional",
+   "fecha": "2026-12-02",
+   "titulo": "Listado provisional de las 108 VPPL de Valenoso",
+   "resumen": "Boadilla publica las bases y el listado provisional de solicitantes de las 108 viviendas VPPL en venta de Valenoso, cuyo plazo cerró en octubre.",
+   "tipo": "FECHAS",
+   "zona": "Boadilla del Monte",
+   "promocionId": "valenoso-boadilla",
+   "fuentes": [
+    {
+     "titulo": "Tu Vivienda Pública",
+     "url": "https://viviendapublica.com/"
     }
    ]
   },
@@ -115,6 +130,21 @@
    ]
   },
   {
+   "id": "sanse-pagos-antes-llaves",
+   "fecha": "2026-09-18",
+   "titulo": "Cooperativas en Sanse piden hasta un 40 % antes de llaves",
+   "resumen": "Compradores de una cooperativa protegida en Cerro del Baile cuentan que se les pide cerca del 40 % del precio antes de la entrega, lo que puede superar 180.000 € en un piso de 3 dormitorios.",
+   "tipo": "PRECIOS_AYUDAS",
+   "zona": "San Sebastián de los Reyes",
+   "promocionId": "cerro-del-baile-sanse",
+   "fuentes": [
+    {
+     "titulo": "La Mirada Norte",
+     "url": "https://www.lamiradanorte.com/la-paradoja-de-la-vivienda-protegida-en-sanse-hasta-180-000-euros-antes-de-tener-las-llaves"
+    }
+   ]
+  },
+  {
    "id": "valgrande-plan-parcial",
    "fecha": "2026-08-04",
    "titulo": "Alcobendas aprueba el plan parcial de Valgrande (Los Carriles)",
@@ -145,6 +175,21 @@
     {
      "titulo": "BOE - Ley 2/2026",
      "url": "https://boe.es/boe/dias/2026/07/28/pdfs/BOE-A-2026-16360.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cerro-del-baile-obras",
+   "fecha": "2026-06-08",
+   "titulo": "Empiezan las obras de Cerro del Baile: 2.198 protegidas",
+   "resumen": "Arranca la urbanización del mayor desarrollo del norte, en San Sebastián de los Reyes: 3.664 viviendas, de ellas 1.480 VPPL y 718 VPPB. Entregas previstas hacia finales de 2029.",
+   "tipo": "PLAN",
+   "zona": "San Sebastián de los Reyes",
+   "promocionId": "cerro-del-baile-sanse",
+   "fuentes": [
+    {
+     "titulo": "Idealista news",
+     "url": "https://www.idealista.com/news/node/900697"
     }
    ]
   },
