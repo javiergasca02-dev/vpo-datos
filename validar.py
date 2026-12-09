@@ -106,8 +106,34 @@ def main():
     if not FECHA.match(sm.get("actualizado") or ""):
         errores.append("segundamano.json: 'actualizado' falta o está mal escrito")
     ids_s = set()
+    ZONA_A = {"Madrid", "Alcobendas", "Boadilla del Monte", "Las Rozas de Madrid", "Majadahonda",
+              "Pozuelo de Alarcón", "San Sebastián de los Reyes", "Tres Cantos"}
+    ZONA_B = {"Ajalvir", "Alcalá de Henares", "Alcorcón", "Algete", "Aranjuez", "Arganda del Rey", "Arroyomolinos",
+              "Brunete", "Ciempozuelos", "Cobeña", "Collado Villalba", "Colmenarejo", "Colmenar Viejo", "Coslada",
+              "El Escorial", "Fuenlabrada", "Fuente el Saz de Jarama", "Galapagar", "Getafe", "Humanes de Madrid",
+              "Leganés", "Mejorada del Campo", "Moraleja de Enmedio", "Móstoles", "Navalcarnero", "Paracuellos de Jarama",
+              "Parla", "Pinto", "Rivas-Vaciamadrid", "San Agustín del Guadalix", "San Fernando de Henares",
+              "San Lorenzo de El Escorial", "San Martín de la Vega", "Torrejón de Ardoz", "Torrelodones", "Valdemoro",
+              "Velilla de San Antonio", "Villanueva de la Cañada", "Villanueva del Pardillo", "Villaviciosa de Odón"}
+    VPPL_M2 = {"A": 2983.03, "B": 2570.48, "C": 2306.03}   # 2026, €/m² útil
+    PROHIBIDO = ["alquiler", "nuda propiedad", "ocupad", "okupa", "subasta", "cesión de remate", "sin posesión"]
     for a in sm.get("anuncios", []):
         aid = a.get("id", "?")
+        mun = (a.get("zona") or "").split(" ·")[0].strip()
+        limite = VPPL_M2["A" if mun in ZONA_A else "B" if mun in ZONA_B else "C"] + 200
+        sup = a.get("m2Utiles") or a.get("m2")
+        if a.get("protegida") is not True:
+            if not a.get("precioPedido") or not sup:
+                errores.append(f"anuncio {aid}: sin precio o m² y no dice ser protegido")
+            elif a["precioPedido"] / sup > limite:
+                errores.append(f"anuncio {aid}: {a['precioPedido'] / sup:.0f} €/m² pasa del límite {limite:.0f} €/m²")
+        texto = ((a.get("titulo") or "") + " " + (a.get("nota") or "") + " " + (a.get("regimen") or "")).lower()
+        for pal in PROHIBIDO:
+            if pal in texto:
+                errores.append(f"anuncio {aid}: parece '{pal}' (no se admite)")
+        if a.get("lat") is not None and a.get("lon") is not None and a.get("zona") in zonas:
+            if not en_zona(a["lon"], a["lat"], zonas[a["zona"]]):
+                errores.append(f"anuncio {aid}: el punto cae fuera de '{a['zona']}'")
         for c in ["id", "fecha", "titulo", "zona", "url", "fuente"]:
             if not a.get(c):
                 errores.append(f"anuncio {aid}: falta '{c}'")
@@ -118,8 +144,6 @@ def main():
             errores.append(f"anuncio {aid}: fecha mal escrita")
         if a.get("zona") and a["zona"] not in zonas:
             errores.append(f"anuncio {aid}: zona '{a['zona']}' no existe")
-        if "alquiler" in ((a.get("titulo") or "") + (a.get("regimen") or "")).lower():
-            errores.append(f"anuncio {aid}: es de alquiler (solo compra)")
     for e in sm.get("edificios", []):
         eid = e.get("id", "?")
         for c in ["id", "nombre", "zona"]:

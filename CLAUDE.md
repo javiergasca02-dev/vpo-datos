@@ -89,27 +89,44 @@ Ordenadas de más nueva a más antigua. Borrar las de más de 12 meses.
 {"actualizado": "AAAA-MM-DD", "anuncios": [ { ... } ], "edificios": [ { ... } ]}
 ```
 
-Pestaña "2ª mano": viviendas protegidas (VPO, VPP, VPPB, VPPL) que un
-particular revende mientras siguen protegidas (precio máximo legal). Solo
-venta, nunca alquiler. Prioridad: norte y noreste de Madrid (Pinar de
-Chamartín, Hortaleza, Sanchinarro, Las Tablas, Valdebebas, Montecarmelo,
-Arroyo del Fresno, Tres Olivos) y Alcobendas / San Sebastián de los Reyes.
+Pestaña "Segunda mano" de la app. Dos tipos de anuncio, SOLO venta:
 
-`anuncios` (anuncios reales de portales con el texto VPO/VPPB/VPPL/protección oficial):
+1. **A precio de protegida**: cualquier piso en venta cuyo precio total entre
+   sus m² sea como mucho el precio máximo de la VPPL de su municipio + 200 €/m².
+   Límite 2026: zona A 2.983,03 + 200 = **3.183 €/m²**; zona B 2.570,48 + 200
+   = 2.770 €/m²; zona C 2.306,03 + 200 = 2.506 €/m² (zonas en `validar.py`).
+2. **Dice ser protegida**: anuncios con el texto VPO, VPP, VPPB, VPPL o
+   "protección oficial" (`"protegida": true`), aunque pasen del límite.
+
+NO añadir: nuda propiedad, pisos ocupados o "sin posesión", subastas, cesiones
+de remate, cuotas/porcentajes de una vivienda, alquiler, multipropiedad,
+locales o trasteros. Prioridad: norte y noreste de Madrid (Pinar de
+Chamartín, Hortaleza, Sanchinarro, Las Tablas, Valdebebas, Montecarmelo,
+Arroyo del Fresno, Tres Olivos) y Alcobendas / San Sebastián de los Reyes;
+después el resto de la Comunidad.
+
+`anuncios`:
 
 | campo | qué es |
 |---|---|
 | id | único, minúsculas con guiones |
 | fecha | día en que se encontró (`AAAA-MM-DD`) |
 | titulo | corto, con tus palabras |
-| zona | clave de `zonas.geojson` |
+| zona | clave de `zonas.geojson` (`Madrid · Hortaleza`, `Alcobendas`...) |
 | barrio, regimen | texto o `null` |
-| m2Utiles, dormitorios, precioPedido | números o `null` (NO inventar) |
+| m2 | superficie que pone el anuncio (normalmente construida) |
+| m2Utiles | solo si el anuncio la da |
+| dormitorios, precioPedido | números |
+| protegida | `true` si el anuncio dice VPO/VPP/VPPB/VPPL/protección oficial; si no, `false` |
+| lat, lon | punto del anuncio o centro del barrio; debe caer dentro de su zona |
+| ubicacionAproximada | `true` si no es la dirección exacta |
 | url | enlace al anuncio |
 | fuente | portal (Idealista, Fotocasa...) |
 | nota | texto o `null` |
 
-Borrar los anuncios de más de 30 días o que ya no existan.
+Lo que no se sepa: `null` (NO inventar). Sin `precioPedido` y `m2` solo se
+admite si `protegida` es `true`. Borrar los anuncios de más de 30 días o que
+ya no existan.
 
 `edificios` (urbanizaciones con vivienda protegida, para saber dónde buscar):
 `id, nombre, zona, barrio, regimen, viviendas, finProteccion (texto, p. ej.
