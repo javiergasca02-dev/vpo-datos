@@ -83,14 +83,48 @@ ayudas. Nada de alquiler.
 
 Ordenadas de más nueva a más antigua. Borrar las de más de 12 meses.
 
+## Segunda mano (`segundamano.json`)
+
+```
+{"actualizado": "AAAA-MM-DD", "anuncios": [ { ... } ], "edificios": [ { ... } ]}
+```
+
+Pestaña "2ª mano": viviendas protegidas (VPO, VPP, VPPB, VPPL) que un
+particular revende mientras siguen protegidas (precio máximo legal). Solo
+venta, nunca alquiler. Prioridad: norte y noreste de Madrid (Pinar de
+Chamartín, Hortaleza, Sanchinarro, Las Tablas, Valdebebas, Montecarmelo,
+Arroyo del Fresno, Tres Olivos) y Alcobendas / San Sebastián de los Reyes.
+
+`anuncios` (anuncios reales de portales con el texto VPO/VPPB/VPPL/protección oficial):
+
+| campo | qué es |
+|---|---|
+| id | único, minúsculas con guiones |
+| fecha | día en que se encontró (`AAAA-MM-DD`) |
+| titulo | corto, con tus palabras |
+| zona | clave de `zonas.geojson` |
+| barrio, regimen | texto o `null` |
+| m2Utiles, dormitorios, precioPedido | números o `null` (NO inventar) |
+| url | enlace al anuncio |
+| fuente | portal (Idealista, Fotocasa...) |
+| nota | texto o `null` |
+
+Borrar los anuncios de más de 30 días o que ya no existan.
+
+`edificios` (urbanizaciones con vivienda protegida, para saber dónde buscar):
+`id, nombre, zona, barrio, regimen, viviendas, finProteccion (texto, p. ej.
+"≈2031"), nota, fuentes` (al menos una fuente).
+
 ## Al actualizar
 
 1. Revisar las promociones existentes: estado, si siguen abiertas, precios,
    fechas nuevas (sobre todo `solicitudPrevista` de las previstas).
 2. Buscar promociones nuevas de compra (fuentes en `README.md`).
-3. Añadir a `noticias.json` las noticias nuevas encontradas y, en cada
+3. Buscar reventas de vivienda protegida para `segundamano.json` (sobre todo
+   en el norte) y quitar anuncios caducados.
+4. Añadir a `noticias.json` las noticias nuevas encontradas y, en cada
    promoción que cambie, una entrada en su `historial`.
-4. Poner la fecha de hoy en `actualizado` (arriba, en los dos archivos) y en
+5. Poner la fecha de hoy en `actualizado` (arriba, en los tres archivos) y en
    cada promoción tocada.
-5. `python3 validar.py` debe decir OK antes de hacer commit.
-6. Commit en `main` con un mensaje que resuma los cambios en español.
+6. `python3 validar.py` debe decir OK antes de hacer commit.
+7. Commit en `main` con un mensaje que resuma los cambios en español.

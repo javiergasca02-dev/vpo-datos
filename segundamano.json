@@ -1,0 +1,102 @@
+{
+ "actualizado": "2026-12-09",
+ "anuncios": [],
+ "edificios": [
+  {
+   "id": "arroyo-del-fresno-amenabar",
+   "nombre": "Arroyo del Fresno · promociones de Amenabar",
+   "zona": "Madrid · Fuencarral-El Pardo",
+   "barrio": "Arroyo del Fresno",
+   "regimen": "VPPB y VPPL (Decreto 74/2009)",
+   "viviendas": 528,
+   "finProteccion": "≈2031",
+   "nota": "Dos promociones protegidas (340 y 188 viviendas) terminadas hacia 2016. Con 15 años de protección desde la calificación definitiva, deberían seguir protegidas hasta 2030-2031: confírmalo en la nota simple.",
+   "fuentes": [
+    {
+     "titulo": "Alimarket: Amenabar en Arroyo del Fresno",
+     "url": "https://www.alimarket.es/construccion/noticia_amp/175102/amenabar-se-hace-con-un-nuevo-solar-en-arroyo-del-fresno"
+    }
+   ]
+  },
+  {
+   "id": "arroyo-del-fresno-cp-grupo",
+   "nombre": "Arroyo del Fresno · CP Grupo",
+   "zona": "Madrid · Fuencarral-El Pardo",
+   "barrio": "Arroyo del Fresno",
+   "regimen": "VPPL",
+   "viviendas": 210,
+   "finProteccion": "≈2030-2031",
+   "nota": "210 VPPL de 3 y 4 dormitorios con entrega prevista a finales de 2015. 15 años de protección desde la calificación definitiva.",
+   "fuentes": [
+    {
+     "titulo": "Idealista: arranca el PAU de Arroyo del Fresno",
+     "url": "https://www.idealista.com/news/node/726073"
+    }
+   ]
+  },
+  {
+   "id": "arroyo-del-fresno-pau",
+   "nombre": "Arroyo del Fresno · todo el barrio",
+   "zona": "Madrid · Fuencarral-El Pardo",
+   "barrio": "Arroyo del Fresno",
+   "regimen": "VPPB / VPPL",
+   "viviendas": null,
+   "finProteccion": null,
+   "nota": "El desarrollo tendrá hasta 3.240 viviendas y el 58 % son protegidas: buena parte de los pisos del barrio tienen precio máximo. Cada edificio tiene su fecha.",
+   "fuentes": [
+    {
+     "titulo": "Ayuntamiento de Madrid: fin de la urbanización de Arroyo del Fresno",
+     "url": "https://diario.madrid.es/blog/notas-de-prensa/concluyen-las-obras-de-urbanizacion-de-arroyo-del-fresno-en-el-distrito-de-fuencarral-el-pardo/"
+    }
+   ]
+  },
+  {
+   "id": "las-tablas-emvs-a2-a3",
+   "nombre": "Las Tablas A-2, A-3 y A-5.2 (EMVS)",
+   "zona": "Madrid · Fuencarral-El Pardo",
+   "barrio": "Las Tablas",
+   "regimen": "VPPB · promoción pública",
+   "viviendas": 311,
+   "finProteccion": null,
+   "nota": "Entregadas en abril de 2009. Al ser de la EMVS son de promoción pública: otra tabla de precios y posible derecho de tanteo. La duración de la protección depende de la norma de la calificación (ver nota simple).",
+   "fuentes": [
+    {
+     "titulo": "EMVS: Memoria de gestión 2009",
+     "url": "https://madrid.es/UnidadesDescentralizadas/UrbanismoyVivienda/Urbanismo/MemoGest2009/8Vivienda/VIVIENDA2EMVSN.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sanchinarro-emvs-venta",
+   "nombre": "Sanchinarro · promociones de la EMVS en venta",
+   "zona": "Madrid · Hortaleza",
+   "barrio": "Sanchinarro",
+   "regimen": "VPP / VPPB · promoción pública",
+   "viviendas": 1305,
+   "finProteccion": null,
+   "nota": "En 2005 la EMVS tenía 280 viviendas protegidas en venta entregadas y 1.025 en obra en Sanchinarro, y en el barrio hay además mucha vivienda protegida privada. Las más antiguas pueden estar saliendo ya de la protección: mira la fecha en la nota simple.",
+   "fuentes": [
+    {
+     "titulo": "Ayuntamiento de Madrid (2005): vivienda protegida en Sanchinarro",
+     "url": "https://www.nuevosvecinos.com/descargas/lazorasanchinarro2/Ayuntamiento_de_Madrid_-_Ga.pdf"
+    }
+   ]
+  },
+  {
+   "id": "valdebebas-vppl",
+   "nombre": "Valdebebas · cooperativas y promociones VPPL",
+   "zona": "Madrid · Hortaleza",
+   "barrio": "Valdebebas",
+   "regimen": "VPPL / VPPB",
+   "viviendas": null,
+   "finProteccion": null,
+   "nota": "Muchas parcelas de Valdebebas son VPPL en cooperativa (por ejemplo, un edificio de 32 VPPL de Burgos & Garrido). Ojo: las de la calle José Luis Pécker, César Cort Botí y Josefina Aldecoa son Plan Vive de ALQUILER y no se venden.",
+   "fuentes": [
+    {
+     "titulo": "Promateriales: 32 viviendas VPPL en Valdebebas",
+     "url": "https://www.proarquitectura.es/pdf/PM74-4.pdf"
+    }
+   ]
+  }
+ ]
+}

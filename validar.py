@@ -101,12 +101,43 @@ def main():
             errores.append(f"noticia {nid}: sin fuentes")
         if "alquiler" in (n.get("titulo") or "").lower():
             errores.append(f"noticia {nid}: es de alquiler (solo compra)")
+    # ---- segundamano.json ----
+    sm = json.load(open("segundamano.json", encoding="utf-8"))
+    if not FECHA.match(sm.get("actualizado") or ""):
+        errores.append("segundamano.json: 'actualizado' falta o está mal escrito")
+    ids_s = set()
+    for a in sm.get("anuncios", []):
+        aid = a.get("id", "?")
+        for c in ["id", "fecha", "titulo", "zona", "url", "fuente"]:
+            if not a.get(c):
+                errores.append(f"anuncio {aid}: falta '{c}'")
+        if aid in ids_s:
+            errores.append(f"anuncio {aid}: id repetido")
+        ids_s.add(aid)
+        if not FECHA.match(a.get("fecha") or ""):
+            errores.append(f"anuncio {aid}: fecha mal escrita")
+        if a.get("zona") and a["zona"] not in zonas:
+            errores.append(f"anuncio {aid}: zona '{a['zona']}' no existe")
+        if "alquiler" in ((a.get("titulo") or "") + (a.get("regimen") or "")).lower():
+            errores.append(f"anuncio {aid}: es de alquiler (solo compra)")
+    for e in sm.get("edificios", []):
+        eid = e.get("id", "?")
+        for c in ["id", "nombre", "zona"]:
+            if not e.get(c):
+                errores.append(f"edificio {eid}: falta '{c}'")
+        if eid in ids_s:
+            errores.append(f"edificio {eid}: id repetido")
+        ids_s.add(eid)
+        if e.get("zona") and e["zona"] not in zonas:
+            errores.append(f"edificio {eid}: zona '{e['zona']}' no existe")
+        if not e.get("fuentes"):
+            errores.append(f"edificio {eid}: sin fuentes")
     total = len(datos.get("promociones", []))
     if errores:
         print(f"{len(errores)} error(es) en {total} promociones:")
         print("\n".join("  - " + e for e in errores))
         sys.exit(1)
-    print(f"OK: {total} promociones y {len(ids_n)} noticias válidas (actualizado {datos['actualizado']}).")
+    print(f"OK: {total} promociones, {len(ids_n)} noticias y {len(sm.get('anuncios', []))} anuncios + {len(sm.get('edificios', []))} edificios de 2ª mano válidos (actualizado {datos['actualizado']}).")
 
 
 if __name__ == "__main__":
