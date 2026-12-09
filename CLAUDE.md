@@ -105,6 +105,18 @@ Chamartín, Hortaleza, Sanchinarro, Las Tablas, Valdebebas, Montecarmelo,
 Arroyo del Fresno, Tres Olivos) y Alcobendas / San Sebastián de los Reyes;
 después el resto de la Comunidad.
 
+Presupuesto del usuario: **hasta 250.000 €** (la app filtra; se pueden
+guardar más caros, pero busca sobre todo los que entren).
+
+Cómo buscar (las webs de portales no se pueden abrir directamente; usar el
+buscador web): consultas como `"VPPL" piso venta Sanchinarro`,
+`"protección oficial" piso Las Tablas idealista`, `site:idealista.com/inmueble
+VPPB Hortaleza`, `"precio máximo legal" piso venta Alcobendas`, y las páginas
+`idealista.com/buscar/venta-viviendas/madrid-madrid/viviendas_vppl/` (también
+`viviendas_vppb`, `vpo`, `proteccion_oficial`; y `alcobendas-madrid`,
+`san-sebastian-de-los-reyes-madrid`, `tres-cantos-madrid`). Las cooperativas
+y promociones nuevas van a `promociones.json`, no aquí.
+
 `anuncios`:
 
 | campo | qué es |
