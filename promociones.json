@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -5132,6 +5132,57 @@
    "id": "cerro-del-baile-sanse",
    "nombre": "Cerro del Baile",
    "municipio": "San Sebastián de los Reyes"
+  },
+  {
+   "promotora": "CooperOpen (gestora de cooperativas)",
+   "distrito": "Chamartín",
+   "barrio": "Madrid Nuevo Norte",
+   "direccion": null,
+   "lat": 40.474,
+   "lon": -3.682,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa (también vivienda libre)",
+   "estado": "PREVISTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "preinscripcion": 3000,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "cambio": "Incluida en la app (captación de interesados abierta)"
+    }
+   ],
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "CooperOpen tiene abierta la captación de interesados (depósito de 3.000 €, recuperable a petición del interesado). La web no da parcela, número de viviendas, precios ni fechas.",
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [],
+   "web": "https://cooperopen.org/madrid-nuevo-norte",
+   "fuentes": [
+    {
+     "titulo": "CooperOpen - Madrid Nuevo Norte",
+     "url": "https://cooperopen.org/madrid-nuevo-norte"
+    }
+   ],
+   "actualizado": "2026-12-11",
+   "notas": "Cooperativa en formación 'a precio de coste' con vivienda libre y protegida VPPL. La web ofrece tenencia en propiedad, cesión de uso y alquiler con opción a compra: a la app solo le interesa la compra en propiedad. No consta que tenga suelo adjudicado. Ubicación aproximada (centro de Madrid Nuevo Norte).",
+   "ejemplo": false,
+   "id": "cooperopen-madrid-nuevo-norte",
+   "nombre": "Cooperativa CooperOpen – Madrid Nuevo Norte",
+   "municipio": "Madrid"
   }
  ]
 }

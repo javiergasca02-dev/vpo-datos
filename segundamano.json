@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "anuncios": [
   {
    "id": "pinar-del-rey-bajo-m2re",
@@ -19,6 +19,25 @@
    "url": "https://www.fotocasa.es/en/buy/homes/madrid-capital/pinar-del-rey/l",
    "fuente": "Fotocasa (M2 Real Estate)",
    "nota": "Planta baja con acceso desde la calle, salón con cocina abierta y 1 baño. Ficha: 107 m²; texto: 77,39 m² útiles (≈2.947 €/m² útil, límite 3.183). Sin comisión de agencia. No se pudo abrir el anuncio individual: comprueba en el listado de Fotocasa que se entrega libre y que es vivienda (cédula)."
+  },
+  {
+   "id": "alcobendas-ctra-fuencarral-bajo-inmoline",
+   "fecha": "2026-12-11",
+   "titulo": "Bajo de 2 dormitorios con garaje en Alcobendas",
+   "zona": "Alcobendas",
+   "barrio": "Zona Industrial (Carretera de Fuencarral)",
+   "regimen": null,
+   "m2": 87,
+   "m2Utiles": null,
+   "dormitorios": 2,
+   "precioPedido": 255000,
+   "protegida": false,
+   "lat": 40.531,
+   "lon": -3.652,
+   "ubicacionAproximada": true,
+   "url": "https://www.fotocasa.es/en/buy/intermediate-floors/alcobendas/all-zones/l",
+   "fuente": "Fotocasa (Inmoline Gestión de Activos)",
+   "nota": "Planta baja amueblada con terraza, 1 baño y 1 plaza de garaje. Ficha: 87 m² (≈2.931 €/m², límite 3.183); la descripción dice 80 m² construidos y útiles (≈3.188 €/m², justo en el límite). No se pudo abrir el anuncio individual: búscalo en el listado de Fotocasa (Alcobendas, Inmoline) y confirma que es vivienda (cédula) y se entrega libre."
   }
  ],
  "edificios": [
