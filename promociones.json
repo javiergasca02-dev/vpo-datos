@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -2524,9 +2524,13 @@
     {
      "fecha": "2026-12-09",
      "cambio": "Incluida en la app"
+    },
+    {
+     "fecha": "2026-12-12",
+     "cambio": "La gestora indica que queda 1 vivienda disponible (98 % vendida); se marca como solicitable"
     }
    ],
-   "solicitable": null,
+   "solicitable": true,
    "soloPMR": false,
    "solicitudPrevista": null,
    "solicitudPrevistaNota": null,
@@ -2550,10 +2554,14 @@
     {
      "titulo": "Brainsre - Valdecarros",
      "url": "https://brainsre.news/valdecarros-madrid/"
+    },
+    {
+     "titulo": "Cooptima - proyectos en Madrid",
+     "url": "https://cooptima.es/proyectos/madrid"
     }
    ],
-   "actualizado": "2026-12-09",
-   "notas": "Cooptima tiene unas 210 viviendas con licencia en Valdecarros. Disponibilidad sin confirmar: pregunta a la gestora.",
+   "actualizado": "2026-12-12",
+   "notas": "Cooptima tiene unas 210 viviendas con licencia en Valdecarros. A 12/12/2026 la web de Cooptima la marca al 98 % comercializada, con 1 vivienda disponible: pregunta a la gestora.",
    "ejemplo": false,
    "id": "vega-valdecarros",
    "nombre": "Vega Valdecarros",
@@ -5182,6 +5190,127 @@
    "ejemplo": false,
    "id": "cooperopen-madrid-nuevo-norte",
    "nombre": "Cooperativa CooperOpen – Madrid Nuevo Norte",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Cooptima (gestora)",
+   "distrito": "Villa de Vallecas",
+   "barrio": "Valdecarros",
+   "direccion": null,
+   "lat": 40.3525,
+   "lon": -3.606,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 95,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-12",
+     "cambio": "Incluida en la app: en venta, solo quedan 2 viviendas adaptadas (PMR)"
+    }
+   ],
+   "solicitable": true,
+   "soloPMR": true,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": 216100,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 216100,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la VPPL (verificar en las bases)"
+   ],
+   "fechas": [],
+   "web": "https://cooptima.es/portfolio/sirio-valdecarros",
+   "fuentes": [
+    {
+     "titulo": "Cooptima - proyectos en Madrid",
+     "url": "https://cooptima.es/proyectos/madrid"
+    },
+    {
+     "titulo": "Piso Propio - Sirio Valdecarros",
+     "url": "https://pisopropio.es/ofertas/sirio-valdecarros-madrid-vppl-cooperativa-cooptima-solo-vivi--bc4a0070"
+    }
+   ],
+   "actualizado": "2026-12-12",
+   "notas": "Cooperativa VPPL de 95 viviendas. A 12/12/2026 Cooptima la da al 90 % comercializada y solo quedan 2 viviendas adaptadas (PMR). Precio orientativo de 216.100 € (2 dormitorios) según Piso Propio; adjudicación por orden hasta agotar.",
+   "ejemplo": false,
+   "id": "sirio-valdecarros",
+   "nombre": "Sirio Valdecarros",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Cooptima (gestora)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Ahijones",
+   "direccion": null,
+   "lat": 40.388,
+   "lon": -3.569,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-12",
+     "cambio": "Incluida en la app: en venta, queda 1 vivienda"
+    }
+   ],
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la VPPL (verificar en las bases)"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Cooptima - proyectos en Madrid",
+     "url": "https://cooptima.es/proyectos/madrid"
+    }
+   ],
+   "actualizado": "2026-12-12",
+   "notas": "Cooperativa VPPL de Cooptima en Los Ahijones. A 12/12/2026 su web la da al 90 % comercializada y queda 1 vivienda. Sin datos públicos de precio ni tipologías: pregunta a la gestora.",
+   "ejemplo": false,
+   "id": "atlas-ahijones",
+   "nombre": "Atlas Ahijones",
    "municipio": "Madrid"
   }
  ]

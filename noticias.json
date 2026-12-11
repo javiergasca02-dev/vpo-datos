@@ -1,6 +1,36 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "noticias": [
+  {
+   "id": "cooptima-sirio-atlas-ultimas",
+   "fecha": "2026-12-12",
+   "titulo": "Últimas viviendas VPPL de Cooptima en Valdecarros y Los Ahijones",
+   "resumen": "La gestora Cooptima mantiene a la venta sus últimas viviendas protegidas en cooperativa: dos adaptadas en Sirio Valdecarros, una en Vega Valdecarros y una en Atlas Ahijones.",
+   "tipo": "PROMOCION",
+   "zona": "Madrid · Villa de Vallecas",
+   "promocionId": "sirio-valdecarros",
+   "fuentes": [
+    {
+     "titulo": "Cooptima - proyectos en Madrid",
+     "url": "https://cooptima.es/proyectos/madrid"
+    }
+   ]
+  },
+  {
+   "id": "asprima-15000-bloqueadas",
+   "fecha": "2026-12-03",
+   "titulo": "Los ayuntamientos recortan en 15.000 viviendas el potencial de la ley de vivienda protegida",
+   "resumen": "Según un informe de Asprima sobre 29 municipios, las condiciones puestas por los plenos reducen un 27 % las viviendas protegidas que permitiría la Ley 2/2026. Tres Cantos la rechazó y Las Rozas, Getafe o Pozuelo la limitan.",
+   "tipo": "PLAN",
+   "zona": null,
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "Moncloa.com - 15.000 viviendas protegidas bloqueadas",
+     "url": "https://www.moncloa.com/2026/12/03/viviendas-protegidas-madrid-bloqueadas-3480315"
+    }
+   ]
+  },
   {
    "id": "empadronamiento-10-anios",
    "fecha": "2026-12-06",
