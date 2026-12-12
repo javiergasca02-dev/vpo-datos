@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -1141,7 +1141,7 @@
    "promotora": "EMSV de Boadilla del Monte (municipal)",
    "distrito": null,
    "barrio": "Valenoso",
-   "direccion": null,
+   "direccion": "Avenida Víctimas del Terrorismo, 25",
    "lat": 40.405,
    "lon": -3.878,
    "ubicacionAproximada": true,
@@ -1150,10 +1150,13 @@
    "numViviendas": 108,
    "plantas": null,
    "ascensor": null,
-   "zonasComunes": [],
+   "zonasComunes": [
+    "Piscina",
+    "Zonas comunes"
+   ],
    "garaje": true,
-   "plazasGaraje": null,
-   "garajeNota": null,
+   "plazasGaraje": 2,
+   "garajeNota": "2 plazas de garaje y 1 trastero incluidos en el precio",
    "trastero": true,
    "preinscripcion": null,
    "capitalSocial": null,
@@ -1165,21 +1168,51 @@
     {
      "fecha": "2026-12-10",
      "cambio": "Publicado el listado provisional de solicitantes (2/12/2026)"
+    },
+    {
+     "fecha": "2026-12-13",
+     "cambio": "Añadidos precios (306.506–411.688 €) y sorteo previsto el 22/12/2026"
     }
    ],
    "solicitable": false,
    "soloPMR": false,
    "solicitudPrevista": null,
    "solicitudPrevistaNota": null,
-   "tipologias": [],
-   "precioDesde": null,
-   "precioHasta": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 4,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 306506,
+   "precioHasta": 411688,
    "entradaPct": null,
    "plazosPago": null,
    "requisitos": [
     "Ingresos: hasta unas 7,5 veces el IPREM (verificar en las bases)",
     "No tener otra vivienda en propiedad (con excepciones)",
-    "Nacionalidad española o residencia legal"
+    "Nacionalidad española o residencia legal",
+    "Empadronamiento en Boadilla al menos 8 de los últimos 10 años"
    ],
    "fechas": [
     {
@@ -1193,6 +1226,18 @@
      "fecha": "2026-12-02",
      "confirmada": true,
      "nota": "Junto con las bases, según Tu Vivienda Pública"
+    },
+    {
+     "tipo": "Sorteo (cupo general y familias numerosas)",
+     "fecha": "2026-12-22",
+     "confirmada": false,
+     "nota": "Fecha publicada por idealista/news en noviembre; las adaptadas se adjudican aparte"
+    },
+    {
+     "tipo": "Obras",
+     "fecha": "2027",
+     "confirmada": false,
+     "nota": "24 meses desde el inicio; ofertas de constructoras hasta el 21/12/2026"
     }
    ],
    "web": null,
@@ -1204,10 +1249,14 @@
     {
      "titulo": "Tu Vivienda Pública",
      "url": "https://viviendapublica.com/"
+    },
+    {
+     "titulo": "idealista/news - Boadilla licita el proyecto de 108 VPPL",
+     "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/11/923490-boadilla-del-monte-madrid-licita-un-proyecto-para-desarrollar-viviendas-protegidas"
     }
    ],
-   "actualizado": "2026-12-10",
-   "notas": "Inscripción cerrada; el 2/12/2026 se publicó el listado provisional. Útil para seguir próximas convocatorias de la EMSV de Boadilla.",
+   "actualizado": "2026-12-13",
+   "notas": "Inscripción cerrada (5.014 solicitudes, unas 46 por vivienda); listado provisional el 2/12/2026. VPPL de 2 a 4 dormitorios, de 306.506 a 411.688 € con 2 garajes y trastero; 4 para familias numerosas y 4 adaptadas. Sorteo previsto el 22/12/2026. Útil para seguir próximas convocatorias de la EMSV de Boadilla.",
    "ejemplo": false,
    "id": "valenoso-boadilla",
    "nombre": "108 VPPL en Valenoso",
@@ -2805,19 +2854,36 @@
     {
      "fecha": "2026-12-09",
      "cambio": "Incluida en la app"
+    },
+    {
+     "fecha": "2026-12-13",
+     "cambio": "Reparcelación aprobada inicialmente (3/11/2026); se añaden sus primeras cooperativas"
     }
    ],
    "solicitable": false,
    "soloPMR": false,
    "solicitudPrevista": null,
-   "solicitudPrevistaNota": "Plan parcial aprobado; Neinor y Culmia se quedan con la mayor parte del suelo protegido. Sin fecha de solicitudes.",
+   "solicitudPrevistaNota": "Reparcelación aprobada inicialmente el 3/11/2026; falta la aprobación definitiva del proyecto de urbanización, sin la que no hay licencias. Obra civil prevista desde 2027. Sin fecha de solicitudes.",
    "tipologias": [],
    "precioDesde": null,
    "precioHasta": null,
    "entradaPct": null,
    "plazosPago": null,
    "requisitos": [],
-   "fechas": [],
+   "fechas": [
+    {
+     "tipo": "Aprobación inicial de la reparcelación",
+     "fecha": "2026-11-03",
+     "confirmada": true,
+     "nota": null
+    },
+    {
+     "tipo": "Inicio de la urbanización",
+     "fecha": "2027",
+     "confirmada": false,
+     "nota": "Previsión de la Junta de Compensación"
+    }
+   ],
    "web": null,
    "fuentes": [
     {
@@ -2827,10 +2893,14 @@
     {
      "titulo": "Madrid Informa - Plan parcial de Valgrande",
      "url": "https://madridinforma.eldiario.es/?p=59987"
+    },
+    {
+     "titulo": "Brainsre - Valgrande: viviendas, fases y plazos",
+     "url": "https://brainsre.news/valgrande-alcobendas/"
     }
    ],
-   "actualizado": "2026-12-09",
-   "notas": "8.600 viviendas en total, el 54 % con algún tipo de protección (unas 4.600). En el borde oeste de Alcobendas, junto al límite con Madrid. Zona A de precios.",
+   "actualizado": "2026-12-13",
+   "notas": "8.600 viviendas en total, el 54 % con algún tipo de protección (unas 4.600). En el borde oeste de Alcobendas, junto al límite con Madrid. Zona A de precios. Primeras cooperativas identificadas: Helia Valgrande (VPPL) y Nysa Valgrande (VPPB) de Galivivienda, y Cooper Valgrande (VPPL) de Gestilar.",
    "ejemplo": false,
    "id": "valgrande-alcobendas",
    "nombre": "Valgrande – Los Carriles",
@@ -5312,6 +5382,176 @@
    "id": "atlas-ahijones",
    "nombre": "Atlas Ahijones",
    "municipio": "Madrid"
+  },
+  {
+   "id": "helia-valgrande",
+   "nombre": "Helia Valgrande",
+   "promotora": "Galivivienda",
+   "municipio": "Alcobendas",
+   "distrito": null,
+   "barrio": "Valgrande (S-1 Los Carriles)",
+   "direccion": null,
+   "lat": 40.535,
+   "lon": -3.665,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "PREVISTA",
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Sin convocatoria ni fecha. Inicio de obras estimado en 02/2027 (Brains), sujeto a licencias.",
+   "numViviendas": 127,
+   "plantas": null,
+   "ascensor": null,
+   "garaje": null,
+   "trastero": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "zonasComunes": [],
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Brainsre - Valgrande: viviendas, fases y plazos",
+     "url": "https://brainsre.news/valgrande-alcobendas/"
+    }
+   ],
+   "actualizado": "2026-12-13",
+   "notas": "Primera cooperativa VPPL identificada en Valgrande (Alcobendas, zona A). Inicio de obras previsto en febrero de 2027 según la base de datos de Brains, condicionado a la aprobación de la urbanización y a la licencia. Sin precios publicados.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "ejemplo": false
+  },
+  {
+   "id": "nysa-valgrande",
+   "nombre": "Nysa Valgrande",
+   "promotora": "Galivivienda",
+   "municipio": "Alcobendas",
+   "distrito": null,
+   "barrio": "Valgrande (S-1 Los Carriles)",
+   "direccion": null,
+   "lat": 40.535,
+   "lon": -3.665,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB · cooperativa",
+   "estado": "PREVISTA",
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Sin convocatoria ni fecha. Inicio de obras estimado en 03/2027 (Brains), sujeto a licencias.",
+   "numViviendas": 70,
+   "plantas": null,
+   "ascensor": null,
+   "garaje": null,
+   "trastero": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "zonasComunes": [],
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Brainsre - Valgrande: viviendas, fases y plazos",
+     "url": "https://brainsre.news/valgrande-alcobendas/"
+    }
+   ],
+   "actualizado": "2026-12-13",
+   "notas": "Cooperativa VPPB en Valgrande (Alcobendas, zona A). Inicio de obras previsto en marzo de 2027 según Brains, condicionado a la urbanización y a la licencia. Sin precios publicados.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "ejemplo": false
+  },
+  {
+   "id": "cooper-valgrande",
+   "nombre": "Cooper Valgrande",
+   "promotora": "Cooper by Gestilar",
+   "municipio": "Alcobendas",
+   "distrito": null,
+   "barrio": "Valgrande (S-1 Los Carriles)",
+   "direccion": null,
+   "lat": 40.535,
+   "lon": -3.665,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "PREVISTA",
+   "solicitable": false,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Proyecto en valoración; solo lista de interesados.",
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "garaje": null,
+   "trastero": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "zonasComunes": [],
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [],
+   "web": "https://www.gestilar.com/es/cooper-valgrande-madrid",
+   "fuentes": [
+    {
+     "titulo": "Gestilar - Cooper Valgrande",
+     "url": "https://www.gestilar.com/es/cooper-valgrande-madrid"
+    }
+   ],
+   "actualizado": "2026-12-13",
+   "notas": "Gestilar la anuncia como \"próximamente\" y \"en fase de valoración\": aún no es seguro que salga. Permite apuntarse a una lista de interesados prioritaria. Sin número de viviendas, precios ni plazos.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "ejemplo": false
   }
  ]
 }

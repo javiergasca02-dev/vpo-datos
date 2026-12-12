@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "noticias": [
   {
    "id": "cooptima-sirio-atlas-ultimas",
@@ -13,21 +13,6 @@
     {
      "titulo": "Cooptima - proyectos en Madrid",
      "url": "https://cooptima.es/proyectos/madrid"
-    }
-   ]
-  },
-  {
-   "id": "asprima-15000-bloqueadas",
-   "fecha": "2026-12-03",
-   "titulo": "Los ayuntamientos recortan en 15.000 viviendas el potencial de la ley de vivienda protegida",
-   "resumen": "Según un informe de Asprima sobre 29 municipios, las condiciones puestas por los plenos reducen un 27 % las viviendas protegidas que permitiría la Ley 2/2026. Tres Cantos la rechazó y Las Rozas, Getafe o Pozuelo la limitan.",
-   "tipo": "PLAN",
-   "zona": null,
-   "promocionId": null,
-   "fuentes": [
-    {
-     "titulo": "Moncloa.com - 15.000 viviendas protegidas bloqueadas",
-     "url": "https://www.moncloa.com/2026/12/03/viviendas-protegidas-madrid-bloqueadas-3480315"
     }
    ]
   },
@@ -47,6 +32,21 @@
     {
      "titulo": "Comunidad de Madrid - nota de prensa",
      "url": "https://www.comunidad.madrid/press-releases/download/111884"
+    }
+   ]
+  },
+  {
+   "id": "asprima-15000-bloqueadas",
+   "fecha": "2026-12-03",
+   "titulo": "Los ayuntamientos recortan en 15.000 viviendas el potencial de la ley de vivienda protegida",
+   "resumen": "Según un informe de Asprima sobre 29 municipios, las condiciones puestas por los plenos reducen un 27 % las viviendas protegidas que permitiría la Ley 2/2026. Tres Cantos la rechazó y Las Rozas, Getafe o Pozuelo la limitan.",
+   "tipo": "PLAN",
+   "zona": null,
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "Moncloa.com - 15.000 viviendas protegidas bloqueadas",
+     "url": "https://www.moncloa.com/2026/12/03/viviendas-protegidas-madrid-bloqueadas-3480315"
     }
    ]
   },
@@ -81,6 +81,21 @@
    ]
   },
   {
+   "id": "valgrande-reparcelacion-cooperativas",
+   "fecha": "2026-11-20",
+   "titulo": "Valgrande da un paso más y aparecen sus primeras cooperativas",
+   "resumen": "Alcobendas aprobó de forma inicial la reparcelación de Valgrande el 3 de noviembre. Galivivienda prepara dos cooperativas protegidas (127 VPPL y 70 VPPB) que podrían arrancar obras a principios de 2027 si llegan las licencias.",
+   "tipo": "PLAN",
+   "zona": "Alcobendas",
+   "promocionId": "helia-valgrande",
+   "fuentes": [
+    {
+     "titulo": "Brainsre - Valgrande: viviendas, fases y plazos",
+     "url": "https://brainsre.news/valgrande-alcobendas/"
+    }
+   ]
+  },
+  {
    "id": "brunete-sorteo-cerrado",
    "fecha": "2026-11-13",
    "titulo": "Cerrada la inscripción del sorteo de 270 viviendas en Brunete",
@@ -92,6 +107,21 @@
     {
      "titulo": "Piso Propio - VPO Madrid 2026",
      "url": "https://pisopropio.es/vivienda-protegida/madrid"
+    }
+   ]
+  },
+  {
+   "id": "valenoso-sorteo-precios",
+   "fecha": "2026-11-11",
+   "titulo": "Valenoso: precios de las 108 VPPL y sorteo en diciembre",
+   "resumen": "La EMSV de Boadilla licita la obra de las 108 VPPL de Valenoso, con precios de unos 306.500 a 411.700 € con dos garajes y trastero. Hubo más de 5.000 solicitudes y el sorteo está previsto para el 22 de diciembre.",
+   "tipo": "FECHAS",
+   "zona": "Boadilla del Monte",
+   "promocionId": "valenoso-boadilla",
+   "fuentes": [
+    {
+     "titulo": "idealista/news",
+     "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/11/923490-boadilla-del-monte-madrid-licita-un-proyecto-para-desarrollar-viviendas-protegidas"
     }
    ]
   },

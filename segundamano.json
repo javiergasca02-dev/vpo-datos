@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "anuncios": [
   {
    "id": "pinar-del-rey-bajo-m2re",
@@ -16,9 +16,9 @@
    "lat": 40.474,
    "lon": -3.65,
    "ubicacionAproximada": true,
-   "url": "https://www.fotocasa.es/en/buy/homes/madrid-capital/pinar-del-rey/l",
+   "url": "https://www.fotocasa.es/en/buy/home/madrid/pinar-del-rey/188925915/d",
    "fuente": "Fotocasa (M2 Real Estate)",
-   "nota": "Planta baja con acceso desde la calle, salón con cocina abierta y 1 baño. Ficha: 107 m²; texto: 77,39 m² útiles (≈2.947 €/m² útil, límite 3.183). Sin comisión de agencia. No se pudo abrir el anuncio individual: comprueba en el listado de Fotocasa que se entrega libre y que es vivienda (cédula)."
+   "nota": "Planta baja con acceso desde la calle, salón con cocina abierta y 1 baño. Ficha: 107 m²; texto: 77,39 m² útiles (≈2.947 €/m² útil, límite 3.183). Sin comisión de agencia. Sigue publicado a 12/12/2026. Comprueba que se entrega libre y que es vivienda (cédula)."
   },
   {
    "id": "alcobendas-ctra-fuencarral-bajo-inmoline",
@@ -38,6 +38,25 @@
    "url": "https://www.fotocasa.es/en/buy/intermediate-floors/alcobendas/all-zones/l",
    "fuente": "Fotocasa (Inmoline Gestión de Activos)",
    "nota": "Planta baja amueblada con terraza, 1 baño y 1 plaza de garaje. Ficha: 87 m² (≈2.931 €/m², límite 3.183); la descripción dice 80 m² construidos y útiles (≈3.188 €/m², justo en el límite). No se pudo abrir el anuncio individual: búscalo en el listado de Fotocasa (Alcobendas, Inmoline) y confirma que es vivienda (cédula) y se entrega libre."
+  },
+  {
+   "id": "coslada-teatinos-bajo-hogalia",
+   "fecha": "2026-12-13",
+   "titulo": "Bajo de 3 dormitorios con terraza en Coslada",
+   "zona": "Coslada",
+   "barrio": "Barrio de la Estación",
+   "regimen": null,
+   "m2": 81,
+   "m2Utiles": null,
+   "dormitorios": 3,
+   "precioPedido": 199500,
+   "protegida": false,
+   "lat": 40.4245,
+   "lon": -3.5555,
+   "ubicacionAproximada": true,
+   "url": "https://www.fotocasa.es/en/buy/ground-floors/poi/cercanias-alcobendas---san-sebastian-de-los-reyes-/l",
+   "fuente": "Fotocasa (Hogalia City)",
+   "nota": "Calle de los Teatinos, urbanización Los Girasoles. Planta baja con terraza privada, cocina independiente y 1 baño. Rebajado de 275.000 a 199.500 €. Ficha: 81 m² (≈2.463 €/m²); la descripción dice 76 m² (≈2.625 €/m²); límite zona B 2.770. No se pudo abrir el anuncio individual: búscalo en Fotocasa (Coslada, Hogalia City)."
   }
  ],
  "edificios": [
