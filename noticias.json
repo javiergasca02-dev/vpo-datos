@@ -1,6 +1,25 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "noticias": [
+  {
+   "id": "cooperativas-pmr-los-cerros-berrocales",
+   "fecha": "2026-12-13",
+   "titulo": "Selene, Ara y Albali II: abiertas solo para viviendas adaptadas",
+   "resumen": "Tres cooperativas protegidas del sureste (Selene de Único Homes y Ara de Ibosa en Los Cerros, Albali II de Ibosa en Los Berrocales) siguen admitiendo compradores por orden de llegada, pero solo les quedan viviendas adaptadas para movilidad reducida.",
+   "tipo": "PROMOCION",
+   "zona": "Madrid · Vicálvaro",
+   "promocionId": "selene-los-cerros",
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - Selene Los Cerros",
+     "url": "https://pisopropio.es/ofertas/selene-los-cerros-madrid-vppb-cooperativa-unico-homes-solo-v--a0510839"
+    },
+    {
+     "titulo": "Piso Propio - Residencial Ara",
+     "url": "https://pisopropio.es/ofertas/residencial-ara-los-cerros-vppl-cooperativa-ibosa-solo-vivie--b271e30f"
+    }
+   ]
+  },
   {
    "id": "cooptima-sirio-atlas-ultimas",
    "fecha": "2026-12-12",
@@ -167,6 +186,40 @@
     {
      "titulo": "Noroeste Madrid",
      "url": "https://www.noroestemadrid.com/2026/09/abierto-el-plazo-de-solicitud-para-optar-a-las-108-viviendas-de-proteccion-publica-en-regimen-de-venta-en-valenoso"
+    }
+   ]
+  },
+  {
+   "id": "iva-4-vivienda-protegida-rdl-29-2026",
+   "fecha": "2026-10-07",
+   "titulo": "IVA del 4 % para más viviendas protegidas",
+   "resumen": "El Real Decreto-ley 29/2026 extiende el IVA superreducido del 4 % a la compra de viviendas protegidas con calificación permanente, no solo a las de régimen especial o promoción pública. Conviene confirmar con la promotora qué tipo aplica a cada promoción.",
+   "tipo": "PRECIOS_AYUDAS",
+   "zona": null,
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "Economist & Jurist - Medidas tributarias del RDL 29/2026",
+     "url": "https://www.economistjurist.es/articulos-juridicos-destacados/medidas-tributarias-del-real-decreto-ley-29-2026-sobre-vivienda/"
+    },
+    {
+     "titulo": "Agencia Tributaria - RDL 29/2026",
+     "url": "https://sede.agenciatributaria.gob.es/Sede/iva/novedades-iva/novedades-normativa-2026/real-decreto-ley-29-2026-octubre.html"
+    }
+   ]
+  },
+  {
+   "id": "essia-torrejon-obras",
+   "fecha": "2026-10-07",
+   "titulo": "Empiezan las obras de 156 VPPL en Aldovea (Torrejón)",
+   "resumen": "Cima Proyectos inicia Residencial Essia, una cooperativa de 156 viviendas de precio limitado de 2 y 3 dormitorios con garaje y trastero en Torrejón de Ardoz.",
+   "tipo": "PROMOCION",
+   "zona": "Torrejón de Ardoz",
+   "promocionId": "essia-torrejon",
+   "fuentes": [
+    {
+     "titulo": "Qué! - Residencial Essia",
+     "url": "https://www.que.es/2026/10/07/residencial-essia-vivienda-protegida-madrid/"
     }
    ]
   },

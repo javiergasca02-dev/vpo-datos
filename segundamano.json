@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "anuncios": [
   {
    "id": "pinar-del-rey-bajo-m2re",
@@ -57,6 +57,25 @@
    "url": "https://www.fotocasa.es/en/buy/ground-floors/poi/cercanias-alcobendas---san-sebastian-de-los-reyes-/l",
    "fuente": "Fotocasa (Hogalia City)",
    "nota": "Calle de los Teatinos, urbanización Los Girasoles. Planta baja con terraza privada, cocina independiente y 1 baño. Rebajado de 275.000 a 199.500 €. Ficha: 81 m² (≈2.463 €/m²); la descripción dice 76 m² (≈2.625 €/m²); límite zona B 2.770. No se pudo abrir el anuncio individual: búscalo en Fotocasa (Coslada, Hogalia City)."
+  },
+  {
+   "id": "sanse-barrilleros-3dorm",
+   "fecha": "2026-12-14",
+   "titulo": "Piso de 2 dormitorios en Santa Bárbara (Sanse)",
+   "zona": "San Sebastián de los Reyes",
+   "barrio": "Santa Bárbara - La Zaporra",
+   "regimen": null,
+   "m2": 88,
+   "m2Utiles": null,
+   "dormitorios": 2,
+   "precioPedido": 269000,
+   "protegida": false,
+   "lat": 40.5495,
+   "lon": -3.6235,
+   "ubicacionAproximada": true,
+   "url": "https://www.fotocasa.es/en/buy/home/san-sebastian-de-los-reyes/heating-terrace/189175602/d",
+   "fuente": "Fotocasa",
+   "nota": "Calle Los Barrilleros, 3.ª planta. Rebajado de 274.000 a 269.000 € (≈3.057 €/m²; límite zona A 3.183). Publicado hace más de 3 meses. No se pudo abrir el anuncio individual: el enlace lleva al listado de Fotocasa de Sanse; búscalo allí por la calle."
   }
  ],
  "edificios": [

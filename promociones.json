@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -4743,8 +4743,8 @@
      "url": "https://pisopropio.es/vivienda-protegida/madrid"
     }
    ],
-   "actualizado": "2026-12-09",
-   "notas": null,
+   "actualizado": "2026-12-14",
+   "notas": "Único Homes tiene abierta en Los Cerros la cooperativa VPPB Residencial Selene (ver selene-los-cerros), que podría ser esta misma.",
    "ejemplo": false,
    "id": "unico-los-cerros",
    "nombre": "Único Homes Los Cerros",
@@ -5552,6 +5552,267 @@
     }
    ],
    "ejemplo": false
+  },
+  {
+   "promotora": "Único Homes (cooperativa)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": null,
+   "lat": 40.4012,
+   "lon": -3.5705,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 213,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-14",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "solicitable": true,
+   "soloPMR": true,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": 215039,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 215039,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la vivienda protegida (verificar en las bases)"
+   ],
+   "fechas": [],
+   "web": "https://unicohomes.com/promocion/residencial-selene",
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - Selene Los Cerros (VPPB, Único Homes)",
+     "url": "https://pisopropio.es/ofertas/selene-los-cerros-madrid-vppb-cooperativa-unico-homes-solo-v--a0510839"
+    }
+   ],
+   "actualizado": "2026-12-14",
+   "notas": "Cooperativa VPPB de 213 viviendas de 2 y 3 dormitorios. A 13/12/2026 Piso Propio la da abierta hasta agotar, por orden de llegada, pero el registro de la Comunidad la anuncia solo para viviendas adaptadas (PMR). Precio orientativo desde 215.039 € según Piso Propio (sin IVA). Puede coincidir con la ficha 'Único Homes Los Cerros' (unico-los-cerros), que estaba en preparación.",
+   "ejemplo": false,
+   "id": "selene-los-cerros",
+   "nombre": "Residencial Selene (Los Cerros)",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Grupo Ibosa (gestora de la cooperativa)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": null,
+   "lat": 40.402,
+   "lon": -3.569,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 166,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-14",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "solicitable": true,
+   "soloPMR": true,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la vivienda protegida (verificar en las bases)"
+   ],
+   "fechas": [],
+   "web": "https://www.grupoibosa.com/nuestras-promociones/promociones-encurso/los-cerros-madrid/residencial-ara.html",
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - Residencial Ara Los Cerros (VPPL, Ibosa)",
+     "url": "https://pisopropio.es/ofertas/residencial-ara-los-cerros-vppl-cooperativa-ibosa-solo-vivie--b271e30f"
+    }
+   ],
+   "actualizado": "2026-12-14",
+   "notas": "Cooperativa VPPL de 166 viviendas. A 13/12/2026 sigue abierta hasta agotar, por orden de llegada, pero solo quedan viviendas adaptadas (PMR) según el registro de la Comunidad. Precio máximo 2.983,03 €/m² útil (sin IVA); no publica precios concretos.",
+   "ejemplo": false,
+   "id": "residencial-ara-los-cerros",
+   "nombre": "Residencial Ara (Los Cerros)",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Grupo Ibosa (gestora de la cooperativa)",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Berrocales",
+   "direccion": null,
+   "lat": 40.3755,
+   "lon": -3.5665,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "numViviendas": 155,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-14",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "solicitable": true,
+   "soloPMR": true,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la vivienda protegida (verificar en las bases)"
+   ],
+   "fechas": [],
+   "web": "https://www.grupoibosa.com/nuestras-promociones/promociones-encurso/los-berrocales/residencial-albali-ii.html",
+   "fuentes": [
+    {
+     "titulo": "Piso Propio - Residencial Albali II Los Berrocales (VPPL, Ibosa)",
+     "url": "https://pisopropio.es/ofertas/residencial-albali-ii-los-berrocales-vppl-cooperativa-ibosa---a04d48ff"
+    }
+   ],
+   "actualizado": "2026-12-14",
+   "notas": "Cooperativa VPPL de 155 viviendas. A 13/12/2026 abierta hasta agotar, por orden de llegada, solo con viviendas adaptadas (PMR). Precio máximo 2.983,03 €/m² útil (sin IVA).",
+   "ejemplo": false,
+   "id": "albali-ii-berrocales",
+   "nombre": "Residencial Albali II (Los Berrocales)",
+   "municipio": "Madrid"
+  },
+  {
+   "promotora": "Cima Proyectos (cooperativa El Árbol de la Vida)",
+   "distrito": null,
+   "barrio": "Aldovea",
+   "direccion": null,
+   "lat": 40.4525,
+   "lon": -3.4655,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_CONSTRUCCION",
+   "numViviendas": 156,
+   "plantas": null,
+   "ascensor": null,
+   "zonasComunes": [],
+   "garaje": true,
+   "plazasGaraje": 2,
+   "garajeNota": "Dos plazas de garaje y un trastero por vivienda, según la noticia",
+   "trastero": true,
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-14",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la vivienda protegida (verificar en las bases)"
+   ],
+   "fechas": [
+    {
+     "tipo": "Inicio de obras",
+     "fecha": "2026-10",
+     "confirmada": true,
+     "nota": null
+    }
+   ],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Qué! - Arrancan las obras de Residencial Essia",
+     "url": "https://www.que.es/2026/10/07/residencial-essia-vivienda-protegida-madrid/"
+    },
+    {
+     "titulo": "Brainsre - Cima Proyectos: Ora Los Sauces y Residencial Essia",
+     "url": "https://brainsre.news/?p=246016"
+    }
+   ],
+   "actualizado": "2026-12-14",
+   "notas": "156 VPPL en cooperativa junto a Ora Los Sauces, ambas de Cima Proyectos en Aldovea. Obras iniciadas en octubre de 2026. No se sabe si quedan plazas en la cooperativa: consulta con la gestora.",
+   "ejemplo": false,
+   "id": "essia-torrejon",
+   "nombre": "Residencial Essia",
+   "municipio": "Torrejón de Ardoz"
   }
  ]
 }
