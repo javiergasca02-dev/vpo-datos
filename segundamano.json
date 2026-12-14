@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "anuncios": [
   {
    "id": "pinar-del-rey-bajo-m2re",
@@ -172,6 +172,22 @@
     {
      "titulo": "Promateriales: 32 viviendas VPPL en Valdebebas",
      "url": "https://www.proarquitectura.es/pdf/PM74-4.pdf"
+    }
+   ]
+  },
+  {
+   "id": "el-robledo-plaza-tres-cantos",
+   "nombre": "El Robledo Plaza (cooperativa Prygesa)",
+   "zona": "Tres Cantos",
+   "barrio": "Calle Industrias 53 (parcela 1.6.A)",
+   "regimen": "VPPL · cooperativa",
+   "viviendas": 73,
+   "finProteccion": null,
+   "nota": "73 VPPL de 2 a 4 dormitorios (69–106 m²), con garaje y trastero, piscina. Vendida al 100 %; entrega prevista en el primer trimestre de 2026. Edificio reciente: alguna reventa futura tendrá precio máximo legal de VPPL.",
+   "fuentes": [
+    {
+     "titulo": "Prygesa - El Robledo Plaza S. Coop.",
+     "url": "https://www.prygesa.es/obra-nueva/madrid/tres-cantos/el-robledo-plaza-s-coop"
     }
    ]
   }

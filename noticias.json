@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "noticias": [
   {
    "id": "cooperativas-pmr-los-cerros-berrocales",
@@ -171,6 +171,21 @@
     {
      "titulo": "Brainsre - Avalmadrid, CaixaBank e Ibosa",
      "url": "https://brainsre.news/?p=319282"
+    }
+   ]
+  },
+  {
+   "id": "tres-cantos-norte-298-protegidas",
+   "fecha": "2026-10-28",
+   "titulo": "Tres Cantos estudia 298 viviendas protegidas en su zona norte",
+   "resumen": "Una modificación del ámbito TC1-RLE1, hoy de uso comercial, permitiría 475 viviendas, de ellas 164 VPPB y 134 VPPL. Aún faltan trámites y no se ha dicho si serán en venta ni cuándo.",
+   "tipo": "PLAN",
+   "zona": "Tres Cantos",
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "Crónica Norte - La zona norte de Tres Cantos podría sumar 475 viviendas",
+     "url": "https://www.cronicanorte.es/viviendas-tres-cantos/258169"
     }
    ]
   },
