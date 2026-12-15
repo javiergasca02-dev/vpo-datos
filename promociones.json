@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -5813,6 +5813,87 @@
    "id": "essia-torrejon",
    "nombre": "Residencial Essia",
    "municipio": "Torrejón de Ardoz"
+  },
+  {
+   "id": "rincon-de-la-dehesa-sanse",
+   "nombre": "Rincón de La Dehesa",
+   "promotora": "Cooperativa gestionada por SERPROCOL",
+   "municipio": "San Sebastián de los Reyes",
+   "distrito": null,
+   "barrio": "Cerro del Baile",
+   "direccion": null,
+   "lat": 40.565,
+   "lon": -3.625,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "La web comercializa la cooperativa con formulario de información, pero no dice si quedan plazas de socio ni da plazos.",
+   "numViviendas": 80,
+   "plantas": null,
+   "ascensor": null,
+   "garaje": true,
+   "trastero": true,
+   "plazasGaraje": 2,
+   "garajeNota": "Las tipologías incluyen dos plazas de aparcamiento y trastero, según la web",
+   "zonasComunes": [],
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": "≈76–90 m²",
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": "≈76–104 m²",
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [],
+   "fechas": [
+    {
+     "tipo": "Compra de la parcela",
+     "fecha": "2025-04",
+     "confirmada": true,
+     "nota": null
+    },
+    {
+     "tipo": "Entrega prevista",
+     "fecha": "2028",
+     "confirmada": false,
+     "nota": "La web dice finales de 2028 o 2029"
+    }
+   ],
+   "web": "https://www.rincondeladehesa.com/rincon-de-la-dehesa/",
+   "fuentes": [
+    {
+     "titulo": "Rincón de La Dehesa - web de la cooperativa",
+     "url": "https://www.rincondeladehesa.com/rincon-de-la-dehesa/"
+    }
+   ],
+   "actualizado": "2026-12-16",
+   "notas": "80 VPPL de 2 y 3 dormitorios en Cerro del Baile (Sanse, zona A, precio máximo VPPL 2.983,03 €/m² útil). Sin precios publicados en la web (hay PDF de condiciones, dossier y memoria de calidades). Aprobación provisional hecha; definitiva sin fecha. Preguntar a SERPROCOL (910 885 221) disponibilidad, aportaciones y % antes de llaves.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "ejemplo": false
   }
  ]
 }
