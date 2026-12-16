@@ -1,6 +1,25 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "noticias": [
+  {
+   "id": "nexo-casarrubuelos-jovenes",
+   "fecha": "2026-12-15",
+   "titulo": "60 protegidas en cooperativa para jóvenes en Casarrubuelos",
+   "resumen": "Grupo Fogesa y el Ayuntamiento firman el convenio de Residencial NEXO: 60 viviendas protegidas (48 VPPB) a precio de coste para menores de 35 años vinculados al municipio. Las solicitudes se admiten hasta el 28 de febrero de 2027.",
+   "tipo": "PROMOCION",
+   "zona": "Casarrubuelos",
+   "promocionId": "nexo-casarrubuelos",
+   "fuentes": [
+    {
+     "titulo": "brainsre.news - Grupo Fogesa: 60 viviendas protegidas en Casarrubuelos",
+     "url": "https://brainsre.news/grupo-fogesa-60-viviendas-protegidas-casarrubuelos/"
+    },
+    {
+     "titulo": "xm2news - Residencial NEXO en Casarrubuelos",
+     "url": "https://xm2news.com/grupo-fogesa-impulsara-residencial-nexo-una-promocion-de-60-viviendas-protegidas-para-jovenes-en-casarrubuelos/"
+    }
+   ]
+  },
   {
    "id": "cooperativas-pmr-los-cerros-berrocales",
    "fecha": "2026-12-13",

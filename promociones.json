@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -5891,6 +5891,86 @@
     {
      "fecha": "2026-12-16",
      "cambio": "Incluida en la app"
+    }
+   ],
+   "ejemplo": false
+  },
+  {
+   "id": "nexo-casarrubuelos",
+   "nombre": "Residencial NEXO",
+   "promotora": "Grupo Fogesa (cooperativa)",
+   "municipio": "Casarrubuelos",
+   "distrito": null,
+   "barrio": null,
+   "direccion": "Avenida del Cantábrico",
+   "lat": 40.171,
+   "lon": -3.832,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB · cooperativa",
+   "estado": "INSCRIPCION_ABIERTA",
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Solicitudes abiertas hasta el 28/02/2027 (correo nexo@arcocomercializacion.com)",
+   "numViviendas": 60,
+   "plantas": null,
+   "ascensor": null,
+   "garaje": true,
+   "trastero": true,
+   "plazasGaraje": 1,
+   "garajeNota": "Todas las viviendas incluyen plaza de garaje y trastero",
+   "zonasComunes": [],
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": "48–60 m²",
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Menores de 35 años",
+    "Empadronados en Casarrubuelos al menos 2 años, o haber trabajado allí ininterrumpidamente los 2 años anteriores al cierre del plazo"
+   ],
+   "fechas": [
+    {
+     "tipo": "Fin del plazo de solicitudes",
+     "fecha": "2027-02-28",
+     "confirmada": true,
+     "nota": null
+    },
+    {
+     "tipo": "Solicitud de licencia de obras",
+     "fecha": "2027-03",
+     "confirmada": false,
+     "nota": "Obras de unos 18 meses desde su inicio"
+    }
+   ],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "brainsre.news - Grupo Fogesa: 60 viviendas protegidas en Casarrubuelos",
+     "url": "https://brainsre.news/grupo-fogesa-60-viviendas-protegidas-casarrubuelos/"
+    },
+    {
+     "titulo": "xm2news - Residencial NEXO en Casarrubuelos",
+     "url": "https://xm2news.com/grupo-fogesa-impulsara-residencial-nexo-una-promocion-de-60-viviendas-protegidas-para-jovenes-en-casarrubuelos/"
+    }
+   ],
+   "actualizado": "2026-12-17",
+   "notas": "60 viviendas protegidas en cooperativa a precio de coste, 48 de ellas VPPB (no se dice el régimen de las otras 12), sobre todo de 2 dormitorios, para jóvenes de Casarrubuelos. Convenio firmado con el Ayuntamiento. Sin precios publicados. Requisito de empadronamiento local: probablemente no aplicable si no vives o trabajas allí.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-17",
+     "cambio": "Incluida en la app (solicitudes abiertas hasta 28/02/2027)"
     }
    ],
    "ejemplo": false
