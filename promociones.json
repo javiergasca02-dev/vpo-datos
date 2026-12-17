@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -1172,6 +1172,10 @@
     {
      "fecha": "2026-12-13",
      "cambio": "Añadidos precios (306.506–411.688 €) y sorteo previsto el 22/12/2026"
+    },
+    {
+     "fecha": "2026-12-18",
+     "cambio": "Publicado el listado de números; sorteo confirmado el 22/12/2026 a las 9:00"
     }
    ],
    "solicitable": false,
@@ -1228,10 +1232,16 @@
      "nota": "Junto con las bases, según Tu Vivienda Pública"
     },
     {
+     "tipo": "Listado de números para el sorteo publicado",
+     "fecha": "2026-12-16",
+     "confirmada": true,
+     "nota": "4.916 solicitudes admitidas (4.740 cupo general, 100 familia numerosa, 76 discapacidad)"
+    },
+    {
      "tipo": "Sorteo (cupo general y familias numerosas)",
      "fecha": "2026-12-22",
-     "confirmada": false,
-     "nota": "Fecha publicada por idealista/news en noviembre; las adaptadas se adjudican aparte"
+     "confirmada": true,
+     "nota": "9:00 en el Auditorio Municipal Raphael (av. Isabel de Farnesio, 16), con emisión en directo en el YouTube del Ayuntamiento"
     },
     {
      "tipo": "Obras",
@@ -1253,10 +1263,14 @@
     {
      "titulo": "idealista/news - Boadilla licita el proyecto de 108 VPPL",
      "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/11/923490-boadilla-del-monte-madrid-licita-un-proyecto-para-desarrollar-viviendas-protegidas"
+    },
+    {
+     "titulo": "Moncloa.com - números del sorteo de las 108 viviendas de Valenoso",
+     "url": "https://www.moncloa.com/2026/12/16/viviendas-protegidas-boadilla-valenoso-2-3487773"
     }
    ],
-   "actualizado": "2026-12-13",
-   "notas": "Inscripción cerrada (5.014 solicitudes, unas 46 por vivienda); listado provisional el 2/12/2026. VPPL de 2 a 4 dormitorios, de 306.506 a 411.688 € con 2 garajes y trastero; 4 para familias numerosas y 4 adaptadas. Sorteo previsto el 22/12/2026. Útil para seguir próximas convocatorias de la EMSV de Boadilla.",
+   "actualizado": "2026-12-18",
+   "notas": "Inscripción cerrada: 5.014 solicitudes, 4.916 admitidas (unas 45 por vivienda). Listado de números publicado el 16/12/2026 y sorteo confirmado el 22/12/2026 a las 9:00 (Auditorio Raphael, también en YouTube); después la EMSV revisará la documentación y formalizará las compraventas. VPPL de 2 a 4 dormitorios, de 306.506 a 411.688 € con 2 garajes y trastero; 4 para familias numerosas y 4 adaptadas. Útil para seguir próximas convocatorias de la EMSV de Boadilla.",
    "ejemplo": false,
    "id": "valenoso-boadilla",
    "nombre": "108 VPPL en Valenoso",
@@ -3316,6 +3330,10 @@
     {
      "fecha": "2026-12-09",
      "cambio": "Incluida en la app"
+    },
+    {
+     "fecha": "2026-12-18",
+     "cambio": "Añadido precio desde 280.983 € (sin IVA)"
     }
    ],
    "solicitable": true,
@@ -3340,7 +3358,7 @@
      "precioHasta": null
     }
    ],
-   "precioDesde": null,
+   "precioDesde": 280983,
    "precioHasta": null,
    "entradaPct": null,
    "plazosPago": null,
@@ -3355,10 +3373,14 @@
     {
      "titulo": "Serprocol - El Brezal",
      "url": "https://www.serprocolinmobiliaria.com/viviendas-en-curso/el-brezal-de-los-berrocales/"
+    },
+    {
+     "titulo": "Piso Propio - El Brezal de los Berrocales",
+     "url": "https://pisopropio.es/ofertas/el-brezal-de-los-berrocales-madrid-vppl-cooperativa-serproco--06862f26"
     }
    ],
-   "actualizado": "2026-12-09",
-   "notas": "Bajos con jardín privado, viviendas en altura y áticos con terraza. Garaje y trastero incluidos.",
+   "actualizado": "2026-12-18",
+   "notas": "Bajos con jardín privado, viviendas en altura y áticos con terraza. Garaje y trastero incluidos. Precio desde 280.983 € sin IVA (10 % aparte), según Piso Propio (17/12/2026), que la da sin plazo abierto y con adjudicación directa por orden de llegada contactando con Serprocol: confirmar disponibilidad con la gestora.",
    "ejemplo": false,
    "id": "el-brezal-berrocales",
    "nombre": "Residencial El Brezal de Los Berrocales",

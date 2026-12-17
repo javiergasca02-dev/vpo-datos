@@ -1,6 +1,21 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "noticias": [
+  {
+   "id": "valenoso-sorteo-numeros",
+   "fecha": "2026-12-16",
+   "titulo": "Boadilla fija el sorteo de las 108 VPPL de Valenoso para el 22 de diciembre",
+   "resumen": "La EMSV de Boadilla ha publicado los números de los 4.916 solicitantes admitidos para las 108 viviendas protegidas en venta de Valenoso. El sorteo será el 22 de diciembre a las 9:00 en el Auditorio Raphael y se emitirá en directo.",
+   "tipo": "FECHAS",
+   "zona": "Boadilla del Monte",
+   "promocionId": "valenoso-boadilla",
+   "fuentes": [
+    {
+     "titulo": "Moncloa.com - números del sorteo de Valenoso",
+     "url": "https://www.moncloa.com/2026/12/16/viviendas-protegidas-boadilla-valenoso-2-3487773"
+    }
+   ]
+  },
   {
    "id": "nexo-casarrubuelos-jovenes",
    "fecha": "2026-12-15",
