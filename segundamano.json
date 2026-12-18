@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "anuncios": [
   {
    "id": "pinar-del-rey-bajo-m2re",
@@ -76,6 +76,25 @@
    "url": "https://www.fotocasa.es/en/buy/home/san-sebastian-de-los-reyes/heating-terrace/189175602/d",
    "fuente": "Fotocasa",
    "nota": "Calle Los Barrilleros, 3.ª planta. Rebajado de 274.000 a 269.000 € (≈3.057 €/m²; límite zona A 3.183). Publicado hace más de 3 meses. No se pudo abrir el anuncio individual: el enlace lleva al listado de Fotocasa de Sanse; búscalo allí por la calle."
+  },
+  {
+   "id": "numancia-amadeo-i-bajo-patio",
+   "fecha": "2026-12-19",
+   "titulo": "Bajo de 3 dormitorios con patio en Numancia",
+   "zona": "Madrid · Puente de Vallecas",
+   "barrio": "Numancia",
+   "regimen": null,
+   "m2": 77,
+   "m2Utiles": 71,
+   "dormitorios": 3,
+   "precioPedido": 215000,
+   "protegida": false,
+   "lat": 40.3965,
+   "lon": -3.659,
+   "ubicacionAproximada": true,
+   "url": "https://www.fotocasa.es/en/buy/home/madrid-capital/air-conditioning-heating-box-room-lift-patio/189657168/d",
+   "fuente": "Fotocasa",
+   "nota": "Calle Amadeo I, planta baja con patio privado amplio, para reformar parcialmente (TORRESRUBI Gestión Inmobiliaria). ≈2.792 €/m² construido (límite zona A 3.183). Publicado hace unos 7 días. Honorarios de agencia de hasta el 3 % + IVA a cargo del comprador."
   }
  ],
  "edificios": [

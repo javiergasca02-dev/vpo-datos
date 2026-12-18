@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -5993,6 +5993,76 @@
     {
      "fecha": "2026-12-17",
      "cambio": "Incluida en la app (solicitudes abiertas hasta 28/02/2027)"
+    }
+   ],
+   "ejemplo": false
+  },
+  {
+   "id": "inara-essent-brunete",
+   "nombre": "Inara Essent",
+   "promotora": null,
+   "municipio": "Brunete",
+   "distrito": null,
+   "barrio": null,
+   "direccion": null,
+   "lat": 40.4005,
+   "lon": -3.998,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB",
+   "estado": "EN_VENTA",
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "numViviendas": 63,
+   "plantas": null,
+   "ascensor": null,
+   "garaje": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "trastero": null,
+   "zonasComunes": [],
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": null,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "Requisitos de VPPB de la Comunidad de Madrid (ingresos, no tener otra vivienda): verificar con el promotor"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Pisopropio - Inara Essent, Brunete (VPPB)",
+     "url": "https://pisopropio.es/ofertas/inara-essent-brunete-vppb--b23c3f72"
+    }
+   ],
+   "actualizado": "2026-12-19",
+   "notas": "Según Pisopropio (comprobado el 17/12/2026): venta directa por orden de llegada, abierta hasta agotar viviendas; precio máximo legal VPPB de 2.231,98 €/m² útil (p. ej. 70 m² útiles ≈ 156.239 € como máximo); precio exacto no publicado. Promotor y ubicación exacta sin confirmar (web citada: inaraessentbrunete.es, no se pudo abrir). Punto en el centro de Brunete.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-19",
+     "cambio": "Incluida en la app"
     }
    ],
    "ejemplo": false

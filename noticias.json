@@ -1,6 +1,21 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "noticias": [
+  {
+   "id": "valdecarros-obras-2027-28410-protegidas",
+   "fecha": "2026-12-18",
+   "titulo": "Valdecarros podría empezar a edificar a principios de 2027",
+   "resumen": "La Junta de Compensación de Valdecarros prevé que las primeras viviendas se empiecen a construir a comienzos de 2027 si llegan las licencias. El desarrollo suma 51.656 viviendas, de las que 28.410 serán protegidas (venta y alquiler); aún no hay fechas de solicitud ni precios.",
+   "tipo": "PLAN",
+   "zona": "Madrid · Villa de Vallecas",
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "El Confidencial Digital - Valdecarros prepara 13.371 viviendas",
+     "url": "https://www.elconfidencialdigital.com/vivir/valdecarros-prepara-13371-viviendas-28410-protegidas/202612181149461511912.html"
+    }
+   ]
+  },
   {
    "id": "valenoso-sorteo-numeros",
    "fecha": "2026-12-16",
