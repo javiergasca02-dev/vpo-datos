@@ -1,6 +1,21 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "noticias": [
+  {
+   "id": "convenio-plan-estatal-2026-2030-madrid",
+   "fecha": "2026-12-17",
+   "titulo": "Firmado el convenio del Plan Estatal de Vivienda 2026-2030 con Madrid",
+   "resumen": "El BOE publica el convenio entre el Ministerio de Vivienda y la Comunidad de Madrid para aplicar el plan estatal, con hasta 540,6 millones de euros del Estado entre 2027 y 2030. Entre sus líneas hay ayudas a promover vivienda con protección pública permanente en suelo privado y en suelo público para venta; las actuaciones concretas se decidirán en una comisión de seguimiento.",
+   "tipo": "PLAN",
+   "zona": null,
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "BOE núm. 312, 17/12/2026 – Convenio Plan Estatal de Vivienda 2026-2030 con la Comunidad de Madrid",
+     "url": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26467.pdf"
+    }
+   ]
+  },
   {
    "id": "valdecarros-obras-2027-28410-protegidas",
    "fecha": "2026-12-18",
