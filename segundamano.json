@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "anuncios": [
   {
    "id": "pinar-del-rey-bajo-m2re",
@@ -18,14 +18,14 @@
    "ubicacionAproximada": true,
    "url": "https://www.fotocasa.es/en/buy/home/madrid/pinar-del-rey/188925915/d",
    "fuente": "Fotocasa (M2 Real Estate)",
-   "nota": "Planta baja con acceso desde la calle, salón con cocina abierta y 1 baño. Ficha: 107 m²; texto: 77,39 m² útiles (≈2.947 €/m² útil, límite 3.183). Sin comisión de agencia. Sigue publicado a 12/12/2026. Comprueba que se entrega libre y que es vivienda (cédula)."
+   "nota": "Planta baja con acceso desde la calle, salón con cocina abierta y 1 baño. Ficha: 107 m²; texto: 77,39 m² útiles (≈2.947 €/m² útil, límite 3.183). Sin comisión de agencia. Sigue publicado a 22/12/2026 (también en Idealista, anuncio 108841946, y otros bajos del mismo vendedor a igual precio). Comprueba que se entrega libre y que es vivienda (cédula)."
   },
   {
    "id": "alcobendas-ctra-fuencarral-bajo-inmoline",
    "fecha": "2026-12-11",
    "titulo": "Bajo de 2 dormitorios con garaje en Alcobendas",
    "zona": "Alcobendas",
-   "barrio": "Zona Industrial (Carretera de Fuencarral)",
+   "barrio": "Valdelacasa (Carretera de Fuencarral)",
    "regimen": null,
    "m2": 87,
    "m2Utiles": null,
@@ -35,9 +35,9 @@
    "lat": 40.531,
    "lon": -3.652,
    "ubicacionAproximada": true,
-   "url": "https://www.fotocasa.es/en/buy/intermediate-floors/alcobendas/all-zones/l",
-   "fuente": "Fotocasa (Inmoline Gestión de Activos)",
-   "nota": "Planta baja amueblada con terraza, 1 baño y 1 plaza de garaje. Ficha: 87 m² (≈2.931 €/m², límite 3.183); la descripción dice 80 m² construidos y útiles (≈3.188 €/m², justo en el límite). No se pudo abrir el anuncio individual: búscalo en el listado de Fotocasa (Alcobendas, Inmoline) y confirma que es vivienda (cédula) y se entrega libre."
+   "url": "https://www.idealista.com/inmueble/113189841/",
+   "fuente": "Idealista (Inmoline Gestión de Activos)",
+   "nota": "Planta baja amueblada con terraza, 1 baño y 1 plaza de garaje. Ficha: 87 m² (≈2.931 €/m², límite 3.183); la descripción dice 80 m² construidos y útiles (≈3.188 €/m², justo en el límite). Sigue publicado a 22/12/2026 en Idealista (también en Fotocasa). Confirma que es vivienda (cédula) y se entrega libre."
   },
   {
    "id": "coslada-teatinos-bajo-hogalia",
@@ -95,6 +95,63 @@
    "url": "https://www.fotocasa.es/en/buy/home/madrid-capital/air-conditioning-heating-box-room-lift-patio/189657168/d",
    "fuente": "Fotocasa",
    "nota": "Calle Amadeo I, planta baja con patio privado amplio, para reformar parcialmente (TORRESRUBI Gestión Inmobiliaria). ≈2.792 €/m² construido (límite zona A 3.183). Publicado hace unos 7 días. Honorarios de agencia de hasta el 3 % + IVA a cargo del comprador."
+  },
+  {
+   "id": "alcobendas-centro-3dorm-92m2",
+   "fecha": "2026-12-22",
+   "titulo": "Piso de 3 dormitorios en Alcobendas Centro",
+   "zona": "Alcobendas",
+   "barrio": "Centro",
+   "regimen": null,
+   "m2": 92,
+   "m2Utiles": null,
+   "dormitorios": 3,
+   "precioPedido": 285000,
+   "protegida": false,
+   "lat": 40.5405,
+   "lon": -3.6385,
+   "ubicacionAproximada": true,
+   "url": "https://www.idealista.com/inmueble/113167475/",
+   "fuente": "Idealista",
+   "nota": "≈3.098 €/m² (límite 3.183). Datos del listado de Idealista (publicado en el último mes); no se pudo abrir la ficha: comprueba planta, ascensor y que se entrega libre. Por encima del presupuesto de 250.000 €."
+  },
+  {
+   "id": "alcobendas-marquesa-aldama-obra-nueva-2dorm",
+   "fecha": "2026-12-22",
+   "titulo": "Obra nueva de 2 dormitorios en Alcobendas Centro (entrega 2027)",
+   "zona": "Alcobendas",
+   "barrio": "Centro (calle Marquesa Viuda de Aldama)",
+   "regimen": null,
+   "m2": 118,
+   "m2Utiles": null,
+   "dormitorios": 2,
+   "precioPedido": 250000,
+   "protegida": false,
+   "lat": 40.5385,
+   "lon": -3.6375,
+   "ubicacionAproximada": true,
+   "url": "https://www.idealista.com/inmueble/113144258/",
+   "fuente": "Idealista",
+   "nota": "En construcción, entrega prevista 08/2027. Listado: 118 m² (≈2.119 €/m²); la descripción habla de 97 m² (≈2.577 €/m²), en ambos casos bajo el límite de 3.183. Precio muy bajo para obra nueva en la zona (en la misma calle hay un piso de 37 m² por 170.000 €): no se pudo abrir la ficha; confirma qué incluye el precio y que no sea una cesión de posición o de un porcentaje."
+  },
+  {
+   "id": "alcobendas-severo-ochoa-loft-80m2",
+   "fecha": "2026-12-22",
+   "titulo": "Loft de 80 m² en avenida Doctor Severo Ochoa (Alcobendas)",
+   "zona": "Alcobendas",
+   "barrio": "Ensanche (avenida Doctor Severo Ochoa)",
+   "regimen": null,
+   "m2": 80,
+   "m2Utiles": null,
+   "dormitorios": 1,
+   "precioPedido": 249000,
+   "protegida": false,
+   "lat": 40.544,
+   "lon": -3.645,
+   "ubicacionAproximada": true,
+   "url": "https://www.idealista.com/inmueble/113310695/",
+   "fuente": "Idealista",
+   "nota": "≈3.112 €/m² (límite 3.183). Datos del listado de Idealista; no se pudo abrir la ficha. Es un loft: comprueba que tenga cédula de habitabilidad / uso vivienda y no sea un local u oficina reconvertido."
   }
  ],
  "edificios": [
