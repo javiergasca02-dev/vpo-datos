@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -6066,6 +6066,343 @@
     }
    ],
    "ejemplo": false
+  },
+  {
+   "promotora": "Novogar (gestora de la cooperativa)",
+   "municipio": "Madrid",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": "Polígono UZP 2.02 Los Cerros s/n (Etapa 1)",
+   "lat": 40.4012,
+   "lon": -3.5705,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB · cooperativa",
+   "estado": "EN_VENTA",
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "numViviendas": 84,
+   "plantas": null,
+   "ascensor": true,
+   "garaje": true,
+   "trastero": true,
+   "plazasGaraje": 1,
+   "garajeNota": "Plaza de garaje incluida en el precio",
+   "zonasComunes": [
+    "Piscina",
+    "Jardines",
+    "Juegos infantiles",
+    "Zona de calistenia",
+    "Ping pong exterior"
+   ],
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": 62,
+     "terraza": true,
+     "precioDesde": 254954,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": true,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 254954,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": "Según el anuncio de un 2 dormitorios de 254.954 €, unos 62.000 € a aportar desde ahora hasta junio de 2027; el resto, a la entrega",
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la vivienda protegida (verificar en las bases)"
+   ],
+   "fechas": [
+    {
+     "tipo": "Entrega prevista",
+     "fecha": "2029",
+     "confirmada": false,
+     "nota": "Segundo semestre de 2029, según el anuncio"
+    }
+   ],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - Erisen Salina (Novogar)",
+     "url": "https://www.idealista.com/pro/novogar/obra-nueva/112819040/"
+    },
+    {
+     "titulo": "Idealista - Piso 2 dormitorios en Erisen Salina",
+     "url": "https://www.idealista.com/pro/novogar/inmueble/112824518/"
+    }
+   ],
+   "actualizado": "2026-12-23",
+   "notas": "Cooperativa VPPB de 84 viviendas de 2 y 3 dormitorios en la Etapa 1 de Los Cerros, todas con terraza (de unos 7 a más de 46 m²), aerotermia y suelo radiante. Anunciada en Idealista a 23/12/2026; el anuncio no dice si el precio lleva IVA. Ejemplo: 2 dormitorios, 77 m² construidos / 62 útiles, 2.ª planta, 254.954 € con garaje y trastero.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "ejemplo": false,
+   "id": "erisen-salina-los-cerros",
+   "nombre": "Erisen Salina (Los Cerros)"
+  },
+  {
+   "promotora": "Servicoop Management (gestora de Las Terrazas de Sorolla, S. Coop. Mad.)",
+   "municipio": "Madrid",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Ahijones",
+   "direccion": "Calle Provisional Ahijones 36 (Etapa 2)",
+   "lat": 40.392,
+   "lon": -3.5672,
+   "ubicacionAproximada": true,
+   "regimen": "VPPB · cooperativa",
+   "estado": "EN_VENTA",
+   "solicitable": true,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "numViviendas": 21,
+   "plantas": null,
+   "ascensor": true,
+   "garaje": true,
+   "trastero": null,
+   "plazasGaraje": 1,
+   "garajeNota": "Una plaza incluida en el precio; segunda plaza y trastero opcionales",
+   "zonasComunes": [
+    "Piscina comunitaria"
+   ],
+   "tipologias": [
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": true,
+     "precioDesde": 334300,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 334300,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la vivienda protegida (verificar en las bases)"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - Obra nueva con VPO en Los Ahijones",
+     "url": "https://www.idealista.com/venta-obranueva/madrid/vicalvaro/los-ahijones/con-vpo/"
+    },
+    {
+     "titulo": "EstateNearMe - Las Terrazas de Sorolla, S. Coop. Mad.",
+     "url": "https://spain.estatenearme.com/madrid/madrid/obra-nueva/las-terrazas-de-sorolla-s-coop-mad"
+    }
+   ],
+   "actualizado": "2026-12-23",
+   "notas": "Cooperativa VPPB pequeña en la Etapa 2 de Los Ahijones, solo pisos de 3 dormitorios y 2 baños (unos 138 m² construidos, terrazas de 10 a 44 m², aerotermia). Idealista la anuncia con 21 viviendas desde 334.300 €; EstateNearMe da 19 viviendas desde 318.700 € (datos quizá antiguos). No consta si el precio lleva IVA ni la fecha de entrega.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "ejemplo": false,
+   "id": "terrazas-sorolla-ahijones",
+   "nombre": "Las Terrazas de Sorolla (Los Ahijones)"
+  },
+  {
+   "promotora": "Grupo Ibosa (gestora de la cooperativa)",
+   "municipio": "Madrid",
+   "distrito": "Villa de Vallecas",
+   "barrio": "Valdecarros",
+   "direccion": null,
+   "lat": 40.355,
+   "lon": -3.606,
+   "ubicacionAproximada": true,
+   "regimen": "Vivienda protegida · cooperativa",
+   "estado": "EN_VENTA",
+   "solicitable": true,
+   "soloPMR": true,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "garaje": null,
+   "trastero": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "zonasComunes": [],
+   "tipologias": [
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": 279155,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 279155,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la vivienda protegida (verificar en las bases)"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - Obra nueva con VPO en Madrid capital",
+     "url": "https://www.idealista.com/venta-obranueva/madrid-madrid/con-vpo/"
+    }
+   ],
+   "actualizado": "2026-12-23",
+   "notas": "A 23/12/2026 Idealista la anuncia desde 279.155 € con pisos de 3 dormitorios, pero solo quedan viviendas para personas con movilidad reducida.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "ejemplo": false,
+   "id": "volans-etapa3-valdecarros",
+   "nombre": "Residencial Volans Etapa 3 (Valdecarros)"
+  },
+  {
+   "promotora": "Grupo Ibosa (gestora de la cooperativa)",
+   "municipio": "Madrid",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Cerros",
+   "direccion": null,
+   "lat": 40.4,
+   "lon": -3.573,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "solicitable": true,
+   "soloPMR": true,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "garaje": true,
+   "trastero": true,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "zonasComunes": [],
+   "tipologias": [],
+   "precioDesde": 251409,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la vivienda protegida (verificar en las bases)"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - Obra nueva con VPO en Madrid capital",
+     "url": "https://www.idealista.com/venta-obranueva/madrid-madrid/con-vpo/"
+    }
+   ],
+   "actualizado": "2026-12-23",
+   "notas": "Cooperativa VPPL con garaje y trastero, pisos de 2, 3 y 4 dormitorios. A 23/12/2026 Idealista la anuncia desde 251.409 €, pero solo para personas con movilidad reducida.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "ejemplo": false,
+   "id": "corvus-los-cerros",
+   "nombre": "Residencial Corvus (Los Cerros)"
+  },
+  {
+   "promotora": "Grupo Ibosa (gestora de la cooperativa)",
+   "municipio": "Madrid",
+   "distrito": "Vicálvaro",
+   "barrio": "Los Berrocales",
+   "direccion": null,
+   "lat": 40.377,
+   "lon": -3.564,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "EN_VENTA",
+   "solicitable": true,
+   "soloPMR": true,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": null,
+   "numViviendas": null,
+   "plantas": null,
+   "ascensor": null,
+   "garaje": null,
+   "trastero": null,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "zonasComunes": [],
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": 255195,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 255195,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": null,
+   "requisitos": [
+    "No tener otra vivienda en propiedad (con excepciones)",
+    "Ingresos dentro de los límites de la vivienda protegida (verificar en las bases)"
+   ],
+   "fechas": [],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Idealista - Obra nueva con VPO en Madrid capital",
+     "url": "https://www.idealista.com/venta-obranueva/madrid-madrid/con-vpo/"
+    }
+   ],
+   "actualizado": "2026-12-23",
+   "notas": "Dos proyectos VPPL en Los Berrocales. A 23/12/2026 Idealista la anuncia desde 255.195 € (2 dormitorios), pero solo para personas con movilidad reducida.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "cambio": "Incluida en la app"
+    }
+   ],
+   "ejemplo": false,
+   "id": "pegasus-berrocales",
+   "nombre": "Residencial Pegasus (Los Berrocales)"
   }
  ]
 }
