@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -1176,6 +1176,10 @@
     {
      "fecha": "2026-12-18",
      "cambio": "Publicado el listado de números; sorteo confirmado el 22/12/2026 a las 9:00"
+    },
+    {
+     "fecha": "2026-12-24",
+     "cambio": "Celebrado el sorteo (22/12/2026): adjudicadas 104 de las 108 viviendas; listas de reserva desde el nº 96 (general) y el 62 (familia numerosa)"
     }
    ],
    "solicitable": false,
@@ -1241,7 +1245,7 @@
      "tipo": "Sorteo (cupo general y familias numerosas)",
      "fecha": "2026-12-22",
      "confirmada": true,
-     "nota": "9:00 en el Auditorio Municipal Raphael (av. Isabel de Farnesio, 16), con emisión en directo en el YouTube del Ayuntamiento"
+     "nota": "Celebrado: adjudicadas 104 viviendas (100 cupo general y 4 familias numerosas); las 4 adaptadas se adjudicarán después según las bases"
     },
     {
      "tipo": "Obras",
@@ -1267,10 +1271,14 @@
     {
      "titulo": "Moncloa.com - números del sorteo de las 108 viviendas de Valenoso",
      "url": "https://www.moncloa.com/2026/12/16/viviendas-protegidas-boadilla-valenoso-2-3487773"
+    },
+    {
+     "titulo": "Noroeste Madrid - adjudicadas por sorteo 104 viviendas de Valenoso",
+     "url": "https://www.noroestemadrid.com/2026/12/adjudicadas-por-sorteo-104-viviendas-con-proteccion-publica-en-regimen-de-venta-en-valenoso/"
     }
    ],
-   "actualizado": "2026-12-18",
-   "notas": "Inscripción cerrada: 5.014 solicitudes, 4.916 admitidas (unas 45 por vivienda). Listado de números publicado el 16/12/2026 y sorteo confirmado el 22/12/2026 a las 9:00 (Auditorio Raphael, también en YouTube); después la EMSV revisará la documentación y formalizará las compraventas. VPPL de 2 a 4 dormitorios, de 306.506 a 411.688 € con 2 garajes y trastero; 4 para familias numerosas y 4 adaptadas. Útil para seguir próximas convocatorias de la EMSV de Boadilla.",
+   "actualizado": "2026-12-24",
+   "notas": "Sorteo celebrado el 22/12/2026: adjudicadas 104 de las 108 VPPL (100 cupo general, 4 familias numerosas); las 4 adaptadas a discapacidad se adjudicarán más adelante. Listas de reserva desde el número 96 (cupo general) y 62 (familia numerosa); números en emsv.es. Hubo 5.014 solicitudes y 4.916 admitidas. Después la EMSV revisará la documentación y formalizará las compraventas. VPPL de 2 a 4 dormitorios, de 306.506 a 411.688 € más IVA, con 2 garajes y trastero. Útil para seguir próximas convocatorias de la EMSV de Boadilla.",
    "ejemplo": false,
    "id": "valenoso-boadilla",
    "nombre": "108 VPPL en Valenoso",

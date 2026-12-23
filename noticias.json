@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "noticias": [
   {
-   "id": "convenio-plan-estatal-2026-2030-madrid",
-   "fecha": "2026-12-17",
-   "titulo": "Firmado el convenio del Plan Estatal de Vivienda 2026-2030 con Madrid",
-   "resumen": "El BOE publica el convenio entre el Ministerio de Vivienda y la Comunidad de Madrid para aplicar el plan estatal, con hasta 540,6 millones de euros del Estado entre 2027 y 2030. Entre sus líneas hay ayudas a promover vivienda con protección pública permanente en suelo privado y en suelo público para venta; las actuaciones concretas se decidirán en una comisión de seguimiento.",
-   "tipo": "PLAN",
-   "zona": null,
-   "promocionId": null,
+   "id": "valenoso-sorteo-104-adjudicadas",
+   "fecha": "2026-12-23",
+   "titulo": "Sorteadas 104 de las 108 VPPL de Valenoso en Boadilla",
+   "resumen": "La EMSV de Boadilla celebró el sorteo de las viviendas protegidas en venta de Valenoso y adjudicó 100 del cupo general y 4 de familias numerosas; las 4 adaptadas se asignarán más adelante. Quedan listas de reserva para cubrir posibles renuncias.",
+   "tipo": "FECHAS",
+   "zona": "Boadilla del Monte",
+   "promocionId": "valenoso-boadilla",
    "fuentes": [
     {
-     "titulo": "BOE núm. 312, 17/12/2026 – Convenio Plan Estatal de Vivienda 2026-2030 con la Comunidad de Madrid",
-     "url": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26467.pdf"
+     "titulo": "Noroeste Madrid - adjudicadas por sorteo 104 viviendas de Valenoso",
+     "url": "https://www.noroestemadrid.com/2026/12/adjudicadas-por-sorteo-104-viviendas-con-proteccion-publica-en-regimen-de-venta-en-valenoso/"
     }
    ]
   },
@@ -28,6 +28,21 @@
     {
      "titulo": "El Confidencial Digital - Valdecarros prepara 13.371 viviendas",
      "url": "https://www.elconfidencialdigital.com/vivir/valdecarros-prepara-13371-viviendas-28410-protegidas/202612181149461511912.html"
+    }
+   ]
+  },
+  {
+   "id": "convenio-plan-estatal-2026-2030-madrid",
+   "fecha": "2026-12-17",
+   "titulo": "Firmado el convenio del Plan Estatal de Vivienda 2026-2030 con Madrid",
+   "resumen": "El BOE publica el convenio entre el Ministerio de Vivienda y la Comunidad de Madrid para aplicar el plan estatal, con hasta 540,6 millones de euros del Estado entre 2027 y 2030. Entre sus líneas hay ayudas a promover vivienda con protección pública permanente en suelo privado y en suelo público para venta; las actuaciones concretas se decidirán en una comisión de seguimiento.",
+   "tipo": "PLAN",
+   "zona": null,
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "BOE núm. 312, 17/12/2026 – Convenio Plan Estatal de Vivienda 2026-2030 con la Comunidad de Madrid",
+     "url": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26467.pdf"
     }
    ]
   },
