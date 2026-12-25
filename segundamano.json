@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "anuncios": [
   {
    "id": "pinar-del-rey-bajo-m2re",
@@ -152,6 +152,63 @@
    "url": "https://www.idealista.com/inmueble/113310695/",
    "fuente": "Idealista",
    "nota": "≈3.112 €/m² (límite 3.183). Datos del listado de Idealista; no se pudo abrir la ficha. Es un loft: comprueba que tenga cédula de habitabilidad / uso vivienda y no sea un local u oficina reconvertido."
+  },
+  {
+   "id": "alcobendas-real-vieja-3dorm-83m2",
+   "fecha": "2026-12-26",
+   "titulo": "Piso de 3 dormitorios y 83 m² para reformar en calle Real Vieja (Alcobendas)",
+   "zona": "Alcobendas",
+   "barrio": "Centro (calle Real Vieja)",
+   "regimen": null,
+   "m2": 83,
+   "m2Utiles": null,
+   "dormitorios": 3,
+   "precioPedido": 248900,
+   "protegida": false,
+   "lat": 40.54,
+   "lon": -3.64,
+   "ubicacionAproximada": true,
+   "url": "https://www.idealista.com/inmueble/112934321/",
+   "fuente": "Idealista",
+   "nota": "≈2.999 €/m² (límite 3.183). 1.ª planta exterior sin ascensor, para reformar, terrazas en salón y cocina. Datos del listado de Idealista; no se pudo abrir la ficha."
+  },
+  {
+   "id": "alcobendas-marquesa-aldama-semisotano-53m2",
+   "fecha": "2026-12-26",
+   "titulo": "Semisótano de 2 dormitorios y 53 m² en Marquesa Viuda de Aldama (Alcobendas)",
+   "zona": "Alcobendas",
+   "barrio": "Centro (calle Marquesa Viuda de Aldama)",
+   "regimen": null,
+   "m2": 53,
+   "m2Utiles": null,
+   "dormitorios": 2,
+   "precioPedido": 139000,
+   "protegida": false,
+   "lat": 40.541,
+   "lon": -3.6375,
+   "ubicacionAproximada": true,
+   "url": "https://www.idealista.com/inmueble/113050424/",
+   "fuente": "Idealista",
+   "nota": "≈2.623 €/m² (límite 3.183). Semisótano exterior sin ascensor, a reformar; rebajado de 149.000 €. Datos del listado de Idealista; no se pudo abrir la ficha."
+  },
+  {
+   "id": "alcobendas-jarama-3dorm-110m2",
+   "fecha": "2026-12-26",
+   "titulo": "Piso de 3 dormitorios y 110 m² en calle Jarama (Alcobendas)",
+   "zona": "Alcobendas",
+   "barrio": "Centro (calle Jarama)",
+   "regimen": null,
+   "m2": 110,
+   "m2Utiles": null,
+   "dormitorios": 3,
+   "precioPedido": 311000,
+   "protegida": false,
+   "lat": 40.537,
+   "lon": -3.6395,
+   "ubicacionAproximada": true,
+   "url": "https://www.idealista.com/inmueble/113329130/",
+   "fuente": "Idealista",
+   "nota": "≈2.827 €/m² (límite 3.183), pero por encima del presupuesto de 250.000 €. 1.ª planta interior sin ascensor. Datos del listado de Idealista; no se pudo abrir la ficha."
   }
  ],
  "edificios": [
