@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "anuncios": [
   {
    "id": "pinar-del-rey-bajo-m2re",
@@ -209,6 +209,25 @@
    "url": "https://www.idealista.com/inmueble/113329130/",
    "fuente": "Idealista",
    "nota": "≈2.827 €/m² (límite 3.183), pero por encima del presupuesto de 250.000 €. 1.ª planta interior sin ascensor. Datos del listado de Idealista; no se pudo abrir la ficha."
+  },
+  {
+   "id": "usera-almendrales-3dorm-115m2",
+   "fecha": "2026-12-27",
+   "titulo": "Piso de 3 dormitorios y 115 m² en Almendrales (Usera)",
+   "zona": "Madrid · Usera",
+   "barrio": "Almendrales",
+   "regimen": null,
+   "m2": 115,
+   "m2Utiles": null,
+   "dormitorios": 3,
+   "precioPedido": 365000,
+   "protegida": false,
+   "lat": 40.3868,
+   "lon": -3.6958,
+   "ubicacionAproximada": true,
+   "url": "https://es.wallapop.com/item/piso-en-venta-en-almendrales-en-madrid-1337230103",
+   "fuente": "Wallapop (anuncio de Yaencontre / Tecnocasa)",
+   "nota": "3.174 €/m² construidos, justo por debajo del límite de 3.183 €/m² (zona A). Por encima del presupuesto de 250.000 €. Sin calle exacta; el anuncio avisa de que algunas imágenes están generadas por IA."
   }
  ],
  "edificios": [
