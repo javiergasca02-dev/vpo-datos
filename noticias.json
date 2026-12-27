@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "noticias": [
   {
    "id": "valenoso-sorteo-104-adjudicadas",
@@ -58,6 +58,21 @@
     {
      "titulo": "Moncloa.com - números del sorteo de Valenoso",
      "url": "https://www.moncloa.com/2026/12/16/viviendas-protegidas-boadilla-valenoso-2-3487773"
+    }
+   ]
+  },
+  {
+   "id": "mejorada-80-vppl-villas-tomillar",
+   "fecha": "2026-12-15",
+   "titulo": "Mejorada del Campo: 80 VPPL en cooperativa en las calles Moscú y Pilar Miró",
+   "resumen": "El suelo municipal se ha adjudicado a la cooperativa Villas del Tomillar para 80 pisos VPPL de 2 y 3 dormitorios desde unos 195.000 € + IVA; hay punto de información desde el 14 de diciembre y las obras no empezarían antes de 2027.",
+   "tipo": "PROMOCION",
+   "zona": "Mejorada del Campo",
+   "promocionId": "villas-del-tomillar-mejorada",
+   "fuentes": [
+    {
+     "titulo": "Crónica del Henares - Mejorada del Campo: qué se sabe de las 80 viviendas protegidas",
+     "url": "https://www.cronicadelhenares.com/2026/12/viviendas-protegidas-mejorada-campo-vox-verificacion.html"
     }
    ]
   },

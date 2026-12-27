@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "promociones": [
   {
    "promotora": "Aurora Homes (gestora); comercializa Excent",
@@ -6411,6 +6411,91 @@
    "ejemplo": false,
    "id": "pegasus-berrocales",
    "nombre": "Residencial Pegasus (Los Berrocales)"
+  },
+  {
+   "id": "villas-del-tomillar-mejorada",
+   "nombre": "Villas del Tomillar (calles Moscú y Pilar Miró)",
+   "promotora": "Villas del Tomillar S. Coop. Mad. (gestión: Ginkgo Gestión)",
+   "municipio": "Mejorada del Campo",
+   "distrito": null,
+   "barrio": null,
+   "direccion": "Calles Moscú y Pilar Miró",
+   "lat": 40.395,
+   "lon": -3.487,
+   "ubicacionAproximada": true,
+   "regimen": "VPPL · cooperativa",
+   "estado": "PREVISTA",
+   "solicitable": null,
+   "soloPMR": false,
+   "solicitudPrevista": null,
+   "solicitudPrevistaNota": "Punto de información municipal abierto desde el 14/12/2026; según documentación citada por Vox (no verificada) la preinscripción exige 1.000 € en cuenta notarial. Sin fecha oficial de inscripción.",
+   "numViviendas": 80,
+   "plantas": null,
+   "ascensor": null,
+   "garaje": true,
+   "trastero": true,
+   "plazasGaraje": null,
+   "garajeNota": null,
+   "zonasComunes": [
+    "Piscina comunitaria"
+   ],
+   "tipologias": [
+    {
+     "dormitorios": 2,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    },
+    {
+     "dormitorios": 3,
+     "unidades": null,
+     "superficieUtil": null,
+     "terraza": null,
+     "precioDesde": null,
+     "precioHasta": null
+    }
+   ],
+   "precioDesde": 195000,
+   "precioHasta": null,
+   "entradaPct": null,
+   "plazosPago": "Entrada estimada de 30.000 a 45.000 € y cuotas aplazadas durante 36 meses",
+   "requisitos": [
+    "Los requisitos publicados no dan prioridad a empadronados"
+   ],
+   "fechas": [
+    {
+     "tipo": "Apertura del punto de información municipal",
+     "fecha": "2026-12-14",
+     "confirmada": true,
+     "nota": "L-V 11:00-14:00 y 16:00-19:00"
+    },
+    {
+     "tipo": "Inicio de obras",
+     "fecha": "2027",
+     "confirmada": false,
+     "nota": "No antes de 2027; la venta del suelo depende de la aprobación definitiva de un Plan Especial (12 meses de plazo)"
+    }
+   ],
+   "web": null,
+   "fuentes": [
+    {
+     "titulo": "Crónica del Henares - Mejorada del Campo: qué se sabe de las 80 viviendas protegidas",
+     "url": "https://www.cronicadelhenares.com/2026/12/viviendas-protegidas-mejorada-campo-vox-verificacion.html"
+    }
+   ],
+   "actualizado": "2026-12-28",
+   "notas": "80 VPPL de 2 y 3 dormitorios con garaje, trastero y piscina. Suelo municipal adjudicado por 3.322.233 € (sin impuestos) a la cooperativa. Precio estimado desde unos 195.000 € + IVA (calle Moscú). El pliego original preveía 63 viviendas.",
+   "preinscripcion": null,
+   "capitalSocial": null,
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "cambio": "Incluida en la app (prevista; punto de información abierto)"
+    }
+   ],
+   "ejemplo": false
   }
  ]
 }

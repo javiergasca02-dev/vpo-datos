@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "anuncios": [
   {
    "id": "pinar-del-rey-bajo-m2re",
@@ -228,6 +228,44 @@
    "url": "https://es.wallapop.com/item/piso-en-venta-en-almendrales-en-madrid-1337230103",
    "fuente": "Wallapop (anuncio de Yaencontre / Tecnocasa)",
    "nota": "3.174 €/m² construidos, justo por debajo del límite de 3.183 €/m² (zona A). Por encima del presupuesto de 250.000 €. Sin calle exacta; el anuncio avisa de que algunas imágenes están generadas por IA."
+  },
+  {
+   "id": "algete-vpo-3dorm-90m2-alquilado",
+   "fecha": "2026-12-28",
+   "titulo": "VPO de 3 dormitorios y 90 m² con garaje en Algete",
+   "zona": "Algete",
+   "barrio": "Algete pueblo",
+   "regimen": "VPO",
+   "m2": 90,
+   "m2Utiles": null,
+   "dormitorios": 3,
+   "precioPedido": 232000,
+   "protegida": true,
+   "lat": 40.597,
+   "lon": -3.497,
+   "ubicacionAproximada": true,
+   "url": "https://es.wallapop.com/item/piso-en-venta-en-algete-pueblo-en-algete-1337222534",
+   "fuente": "Wallapop (anuncio de Yaencontre)",
+   "nota": "2.578 €/m² construidos (límite zona B 2.770 €/m²). Precio = máximo legal vigente al transmitir. Alquilado a 710 €/mes hasta el 27/06/2027. Última planta, 2 baños, a reformar; 104 m² en Catastro incluyendo 14 m² de garaje. No se puede tener otra VPO."
+  },
+  {
+   "id": "usera-almendrales-3dorm-68m2-alquilado",
+   "fecha": "2026-12-28",
+   "titulo": "Piso de 3 dormitorios y 68 m² en Almendrales (Usera)",
+   "zona": "Madrid · Usera",
+   "barrio": "Almendrales",
+   "regimen": null,
+   "m2": 68,
+   "m2Utiles": null,
+   "dormitorios": 3,
+   "precioPedido": 210000,
+   "protegida": false,
+   "lat": 40.3865,
+   "lon": -3.6962,
+   "ubicacionAproximada": true,
+   "url": "https://es.wallapop.com/item/piso-en-venta-en-almendrales-en-madrid-1270726587",
+   "fuente": "Wallapop (anuncio de Yaencontre / Tecnocasa)",
+   "nota": "3.088 €/m² (límite zona A 3.183 €/m²). Alquilado a 900 €/mes hasta marzo de 2027. 4ª planta sin ascensor, terraza, sin garaje. Sin calle exacta."
   }
  ],
  "edificios": [
