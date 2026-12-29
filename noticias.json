@@ -1,6 +1,25 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "noticias": [
+  {
+   "id": "la-electrica-villaverde-773-protegidas",
+   "fecha": "2026-12-29",
+   "titulo": "Aprobado inicialmente el barrio La Eléctrica en Villaverde, con 773 viviendas protegidas",
+   "resumen": "El Ayuntamiento de Madrid ha dado el primer visto bueno a la modificación del Plan General para levantar 2.247 viviendas en la antigua fábrica de Alcatel; 385 serán de precio limitado y 388 de precio básico. No se ha dicho si se venderán o alquilarán ni hay fechas: falta completar la tramitación urbanística.",
+   "tipo": "PLAN",
+   "zona": "Madrid · Villaverde",
+   "promocionId": null,
+   "fuentes": [
+    {
+     "titulo": "Que.madrid: nuevo barrio en Villaverde con 773 viviendas protegidas",
+     "url": "https://www.que.madrid/2026/12/29/nuevo-barrio-villaverde-viviendas-protegidas-601680/"
+    },
+    {
+     "titulo": "Brainsre.news: La Eléctrica de Villaverde, 2.247 viviendas",
+     "url": "https://brainsre.news/la-electrica-villaverde-2247-viviendas/"
+    }
+   ]
+  },
   {
    "id": "valenoso-sorteo-104-adjudicadas",
    "fecha": "2026-12-23",
